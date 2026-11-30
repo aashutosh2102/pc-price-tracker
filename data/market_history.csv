@@ -4215,3 +4215,69 @@ date,category,key,brand,name,url,price
 2026-11-29,Case,Mid Tower ATX,Corsair,Corsair 3200D RS ARGB White ATX Mid Tower Case,https://mdcomputers.in/product/corsair-3200d-rs-argb-wh-mid-tower-cabinet-cc-9011345-ww,6350
 2026-11-29,Case,Mid Tower E-ATX,Hyte,Hyte Y50 RGB E-ATX Mid Tower Case,https://mdcomputers.in/product/hyte-y50-rgb-mid-tower-cabinet-cs-hyte-y50rgb-bb,13500
 2026-11-29,Case,Full Tower E-ATX,Cooler,Cooler Master Cosmos Alpha E-ATX Full Tower Case,https://mdcomputers.in/product/cooler-master-cosmos-alpha-mid-tower-cabinet-c700-kgnn-s00,33340
+2026-11-30,CPU,Core Ultra 5 225F,Intel,Intel Core Ultra 5 225F Processor,https://mdcomputers.in/product/intel-ultra-5-225f-bx80768225f-desktop-processor,13399
+2026-11-30,GPU,RTX 3050 6GB,Asus,Asus Dual RTX 3050 OC Edition 6GB Gaming Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rtx3050-o6g,28949
+2026-11-30,GPU,RTX 3050 6GB,Asus,Asus RTX 3050 LP BRK OC 6GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-graphics-card-rtx3050-o6g-lp-brk,29599
+2026-11-30,GPU,RTX 3050 8GB,Gigabyte,Gigabyte RTX 3050 Windforce OC V2 8GB Gaming Graphics Card,https://mdcomputers.in/product/gigabyte-windforce-graphics-card-gv-n3050wf2ocv2-8gd,36999
+2026-11-30,GPU,RX 7600,Asus,ASUS Dual RX 7600 EVO OC 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rx7600-o8g-evo,40500
+2026-11-30,GPU,RX 7600,Gigabyte,Gigabyte RX 7600 Gaming OC 8GB Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-r76gaming-oc-8gd,43500
+2026-11-30,GPU,RTX 5050,Msi,MSI RTX 5050 Shadow 2X OC 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/msi-rtx-5050-8g-shadow-2x-graphics-card-g5050-8s2c,47499
+2026-11-30,GPU,RTX 5050,Gigabyte,Gigabyte RTX 5050 Windforce OC V2 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/gigabyte-windforce-oc-v2-graphics-card-gv-n5050wf2ocv2-8gd,48155
+2026-11-30,GPU,RTX 3060 12GB,Colorful,Colorful RTX 3060 Battle AX Duo 12GB V2-V Graphics Card,https://mdcomputers.in/product/colorful-graphics-card-rtx-3060-battle-ax-duo-12gb-v2-v,51500
+2026-11-30,GPU,RTX 5060 Ti 8GB,Gigabyte,Gigabyte RTX 5060 Ti Windforce Max OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-rtx-5060-ti-windforce-gpu-gv-n506twf2max-oc-8gd,65290
+2026-11-30,GPU,RX 9070 GRE,Asus,ASUS Prime Radeon RX 9070 GRE EVO OC 12GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rx9070gre-o12g-evo,71100
+2026-11-30,GPU,RX 9060 XT 16GB,Gigabyte,Gigabyte RX 9060 XT Gaming OC 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-r9060xtgaming-oc-16gd,73500
+2026-11-30,GPU,RX 9060 XT 16GB,Asrock,ASRock RX 9060 XT Challenger OC 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asrock-challenger-graphics-card-rx9060xt-cl-16go,73999
+2026-11-30,GPU,RTX 5060 Ti 8GB,Asus,Asus T1 RTX 5060 Ti OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-t1-graphics-card-rtx5060ti-o8g-gaming,76447
+2026-11-30,GPU,RX 9060 XT 16GB,Asus,ASUS Prime RX 9060 XT OC Edition 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g,82000
+2026-11-30,GPU,RTX 5060 Ti 16GB,Gigabyte,Gigabyte RTX 5060 Ti Eagle Max OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-graphics-card-rtx-5060-ti-gv-n506teaglemax-oc-16gd,109599
+2026-11-30,GPU,RTX 5070,Gigabyte,Gigabyte RTX 5070 Eagle OC SFF 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-rtx-5070-eagle-graphics-card-gv-n5070eagle-oc-12gd,117749
+2026-11-30,RAM,DDR5 8GB 5600,Adata,Adata 8GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-8gb-5600mhz-ad5u56008g-s,13999
+2026-11-30,RAM,DDR5 16GB 5600,Adata,Adata 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ran-16gb-ddr5-5600mhz-ad5u560016g-s,23399
+2026-11-30,RAM,DDR5 16GB 5600,Adata,Adata XPG Lancer Blade 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u5600c4616g-slabbk,25599
+2026-11-30,RAM,DDR5 16GB 5600,Adata,Adata XPG Lancer Blade White 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u5600c4616g-slabwh,25599
+2026-11-30,RAM,DDR5 16GB 5200,Corsair,Corsair Vengeance 16GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/corsair-vengeance-16gb-ddr5-5200mhz-cmk16gx5m1b5200c40,25960
+2026-11-30,RAM,DDR5 16GB 6000,Patriot,Patriot Viper Elite 5 White 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/patriot-ram-viper-elite-5-16gb-veb516g6030w,26980
+2026-11-30,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade RGB 16GB 6000MHz CL48 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ax5u6000c4816g-slabrbk,26999
+2026-11-30,RAM,DDR5 16GB 6000,Corsair,Corsair Vengeance Grey 16GB 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-16gb-ddr5-cmk16gx5m1d6000z38,27835
+2026-11-30,RAM,DDR5 16GB 5200,Kingston,Kingston Fury Beast 16GB 5200MHz CL36 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-16gb-5200mhz-ddr5-kf552c36bbe-16,27999
+2026-11-30,RAM,DDR5 16GB 5200,Kingston,Kingston Fury Beast White 16GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-16gb-ddr5-kf552c40bw-16,27999
+2026-11-30,RAM,DDR5 16GB 6000,Corsair,Corsair Vengeance 16GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36,28399
+2026-11-30,RAM,DDR5 16GB 6000,Teamgroup,TeamGroup T-Force Vulcan 16GB 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01,28699
+2026-11-30,RAM,DDR5 32GB 5200,G.Skill,G.Skill Ripjaws S5 32GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-32gb-f5-5200j4040a32gx1-rs5k,49880
+2026-11-30,RAM,DDR5 32GB 5600,Adata,Adata XPG Lancer Blade White 32GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u5600c4632g-slabwh,52199
+2026-11-30,RAM,DDR5 32GB 6000,G.Skill,G.Skill Ripjaws S5 Matte Black 32GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-32gb-ddr5-f5-6000j3636f32gx1-rs5k,57099
+2026-11-30,SSD,128GB SATA,Verbatim,Verbatim Vi550 S3 128GB SATA SSD,https://mdcomputers.in/product/verbatim-vi550-s3-128gb-sata-ssd-49350,2410
+2026-11-30,SSD,1000GB Gen4,Wd,WD Black SN7100 NVMe 1TB Gen4 SSD,https://mdcomputers.in/product/wd-black-sn7100-1tb-nvme-ssd-wds100t4x0e,18240
+2026-11-30,SSD,480GB SATA,Kingston,Kingston DC600M 480GB Enterprise SSD,https://mdcomputers.in/product/kingston-dc600m-480gb-enterprise-ssd,39660
+2026-11-30,SSD,960GB SATA,Kingston,Kingston DC600M 960GB Enterprise SSD,https://mdcomputers.in/product/kingston-enterprise-ssd-sedc600m-960g,55760
+2026-11-30,SSD,3840GB SATA,Kingston,Kingston DC600M 3.84TB Enterprise SSD,https://mdcomputers.in/product/kingston-enterprise-ssd-sedc600m-3840g,198080
+2026-11-30,CPU Cooler,Air,Arctic,Arctic Alpine 17 CO CPU Air Cooler,https://mdcomputers.in/product/arctic-alpine-17-co-cpu-air-cooler-acalp00041a,3449
+2026-11-30,CPU Cooler,Air,Arctic,Arctic Freezer 36 CPU Air Cooler,https://mdcomputers.in/product/arctic-freezer-36-cpu-air-cooler-acfre00121a,3300
+2026-11-30,CPU Cooler,Air,Arctic,Arctic Freezer 36 CPU Air Cooler (Black),https://mdcomputers.in/product/arctic-freezer-36-cpu-air-cooler-acfre00123a,3450
+2026-11-30,CPU Cooler,Air,Arctic,Arctic Freezer 36 CO CPU Air Cooler,https://mdcomputers.in/product/arctic-freezer-36-co-cpu-air-cooler-acfre00122a,3450
+2026-11-30,CPU Cooler,Air,Arctic,Arctic Freezer 36 ARGB CPU Air Cooler (Black),https://mdcomputers.in/product/arctic-freezer-36-cpu-air-cooler-acfre00124a,3920
+2026-11-30,CPU Cooler,Air,Arctic,Arctic Freezer 36 ARGB CPU Air Cooler (White),https://mdcomputers.in/product/arctic-freezer-36-white-cpu-air-cooler-acfre00125a,4075
+2026-11-30,CPU Cooler,Liquid 360mm,Antec,Antec Luna 360 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/antec-luna-360-argb-cpu-liquid-cooler,5000
+2026-11-30,CPU Cooler,Liquid 240mm,Arctic,Arctic Liquid Freezer III Pro 240 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-240mm-liquid-cooler-acfre00182a,8650
+2026-11-30,CPU Cooler,Liquid 280mm,Arctic,Arctic Liquid Freezer III Pro 280 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-280mm-cpu-cooler-acfre00183a,8850
+2026-11-30,CPU Cooler,Liquid,Arctic,Arctic Liquid Freezer III 280mm ARGB White CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-wh-280mm-cooler-acfre00151a,9340
+2026-11-30,CPU Cooler,Liquid 360mm,Arctic,Arctic Liquid Freezer III Pro 360 CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-360mm-liquid-cooler-acfre00180a,9530
+2026-11-30,CPU Cooler,Air,Cooler,Cooler Master V8 ACE 3DHP 120mm Air Cooler for Intel CPU,https://mdcomputers.in/product/cooler-master-v8-ace-3dhp-intel-cpu-air-cooler-mam-t6hp-225pk-rb,9900
+2026-11-30,CPU Cooler,Liquid 360mm,Arctic,Arctic Liquid Freezer III Pro 360 ARGB Black CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-bk-360mm-liquid-cooler-acfre00184a,10950
+2026-11-30,CPU Cooler,Liquid,Arctic,Arctic Liquid Freezer III Pro 420mm CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-420mm-liquid-cooler-acfre00181a,14900
+2026-11-30,CPU Cooler,Liquid,Arctic,Arctic Liquid Freezer III Pro 420mm ARGB CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-420mm-liquid-cooler-acfre00185a,16150
+2026-11-30,CPU Cooler,Liquid 420mm,Arctic,Arctic Liquid Freezer III Pro 420 ARGB White CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-wh-420mm-cooler-acfre00189a,17350
+2026-11-30,CPU Cooler,Liquid,Arctic,Arctic Liquid Freezer WS360 SP6 CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-ws360-sp6-cpu-cooler-acfre00201a,25000
+2026-11-30,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 350 ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-elite-350-mini-tower-cabinet-e350-kgnn-s00,4200
+2026-11-30,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 301 ARGB White M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-elite-mini-tower-cabinet-e301-wgnn-s00,4400
+2026-11-30,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 490 ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-elite-490-mini-tower-cabinet-e490-khnn-s00,4800
+2026-11-30,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 481 Wood ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-elite-481-wood-mini-tower-cabinet-e481-khnn-s00,5000
+2026-11-30,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 481 Wood White ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-elite-481-wood-mini-tower-cabinet-e481-whnn-s00,5300
+2026-11-30,Case,Mid Tower ATX,Cooler,Cooler Master Elite 681 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-elite-681-mid-tower-cabinet-e681-khnn-s00,5900
+2026-11-30,Case,Mid Tower E-ATX,Corsair,Corsair 5000D CORE AIRFLOW White E-ATX Mid Tower Case,https://mdcomputers.in/product/corsair-5000d-core-airflow-white-mid-tower-cabinet-cc-9011262-ww,5900
+2026-11-30,Case,Mid Tower E-ATX,Cooler,Cooler Master Qube 540 Stardust Iron E-ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-qube-540-stardust-iron-mid-tower-cabinet,6400
+2026-11-30,Case,Mid Tower M-ATX,Cooler,Cooler Master MasterFrame 400 Mesh ARGB M-ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-400-mesh-mid-tower-cabinet,12500
+2026-11-30,Case,Mid Tower E-ATX,Arctic,Arctic Xtender VG ARGB Mirror Black E-ATX Mid Tower Case,https://mdcomputers.in/product/arctic-xtender-vg-mid-tower-cabinet-acpcc00019a,16320
+2026-11-30,Case,Mid Tower E-ATX,Arctic,Arctic Xtender VG ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/arctic-xtender-vg-white-mid-tower-cabinet-acpcc00017a,16320
+2026-11-30,Case,Full Tower E-ATX,Cooler,Cooler Master HAF II 500 E-ATX Full Tower Workstation Case,https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00,17000
