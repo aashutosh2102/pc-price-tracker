@@ -5406,3 +5406,76 @@ date,category,key,brand,name,url,price
 2026-12-07,Case,Mid Tower E-ATX,Arctic,Arctic Xtender VG ARGB Mirror Black E-ATX Mid Tower Case,https://mdcomputers.in/product/arctic-xtender-vg-mid-tower-cabinet-acpcc00019a,16500
 2026-12-07,Case,Mid Tower E-ATX,Arctic,Arctic Xtender VG ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/arctic-xtender-vg-white-mid-tower-cabinet-acpcc00017a,16500
 2026-12-07,Case,Full Tower E-ATX,Cooler,Cooler Master HAF II 500 E-ATX Full Tower Workstation Case,https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00,17600
+2026-12-08,CPU,Core i3-14100F,Intel,Intel Core i3-14100F Processor,https://mdcomputers.in/product/intel-i3-14100f-bx8071514100f-desktop-processor,11180
+2026-12-08,CPU,Core i5-12400F,Intel,Intel Core i5-12400F Processor,https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor,13950
+2026-12-08,CPU,Core i5-10400,Intel,Intel Core i5-10400 Processor,https://mdcomputers.in/product/intel-i5-10400-bx8070110400-desktop-processor,14480
+2026-12-08,CPU,Core i5-14400F,Intel,Intel Core i5-14400F Processor,https://mdcomputers.in/product/intel-i5-14400f-bx8071514400f-desktop-processor,15550
+2026-12-08,GPU,RTX 3050 8GB,Inno3D,Inno3d RTX 3050 Twin X2 8GB Graphics Card,https://mdcomputers.in/product/inno3d-twin-x2-graphics-card-rtx-3050-n30502-08d6-1711va41,37099
+2026-12-08,GPU,RTX A1000,Nvidia,NVIDIA Quadro RTX A1000 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/nvidia-quadro-graphics-card-rtx-a1000-900-5g172-2580-000,59100
+2026-12-08,GPU,RX 9060 XT 16GB,Asus,ASUS Prime RX 9060 XT OC Edition 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g,82000
+2026-12-08,GPU,RTX 5070,Zotac,Zotac Gaming RTX 5070 Solid OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5070-solid-oc-graphics-card-zt-b50700j-10p,117299
+2026-12-08,GPU,RTX 5080,Msi,MSI RTX 5080 Ventus 3X OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-ventus-3x-oc-graphics-card-g5080-16v3c,263399
+2026-12-08,Motherboard,H810 mATX,Gigabyte,Gigabyte H810M K DDR5 M-ATX Motherboard,https://mdcomputers.in/product/gigabyte-h810m-k-motherboard,7799
+2026-12-08,RAM,DDR4 8GB 3200,Crucial,Crucial 8GB 3200MHz CL22 DDR4 RAM,https://mdcomputers.in/product/crucial-ram-cb8gu3200,5690
+2026-12-08,RAM,DDR4 8GB 3200,Adata,Adata XPG Gammix D35 8GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/adata-ram-xpg-gammix-d35-8gb-ddr4-ax4u32008g16a-sbkd35,6499
+2026-12-08,RAM,DDR4 16GB 3200,Klevv,Klevv Bolt X 16GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/klevv-ram-bolt-x-16gb-ddr4-kd4agu880-32a160t,11585
+2026-12-08,RAM,DDR4 16GB 3200,Corsair,Corsair Vengeance LPX 16GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-lpx-cmk16gx4m1e3200c16,12685
+2026-12-08,RAM,DDR5 8GB 5600,Adata,Adata 8GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-8gb-5600mhz-ad5u56008g-s,13760
+2026-12-08,RAM,DDR5 16GB 4800,Adata,Adata 16GB 4800MHz CL40 DDR5 RAM,https://mdcomputers.in/product/adata-ram-16gb-ddr5-4800mhz-ad5u480016g-s,22440
+2026-12-08,RAM,DDR5 16GB 5600,Adata,Adata 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ran-16gb-ddr5-5600mhz-ad5u560016g-s,23840
+2026-12-08,RAM,DDR5 16GB 5600,Adata,ADATA XPG ARMAX RGB 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-armax-rgb-ddr5-16gb-ax5u5600c4616g-samrbk,24299
+2026-12-08,RAM,DDR5 16GB 5600,Adata,Adata XPG Lancer Blade 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u5600c4616g-slabbk,24780
+2026-12-08,RAM,DDR5 16GB 5600,Adata,Adata XPG Lancer Blade White 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u5600c4616g-slabwh,24780
+2026-12-08,RAM,DDR5 16GB 5200,Kingston,Kingston Fury Beast 16GB 5200MHz CL36 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-16gb-5200mhz-ddr5-kf552c36bbe-16,24799
+2026-12-08,RAM,DDR5 16GB 6000,G.Skill,G.Skill Ripjaws S5 Matte Black 16GB 6000MHz CL36-36 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-16gb-ddr5-f5-6000j3636f16gx1-rs5k,28040
+2026-12-08,RAM,DDR5 16GB 6000,G.Skill,G.Skill Trident Z5 RGB 16GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/g-skill-trident-z5-rgb-16gb-ddr5-f5-6000j3636f16gx1-tz5rk,28160
+2026-12-08,RAM,DDR5 32GB 5600,Geil,Geil Orion V 32GB 5600MHz CL38 DDR5 RAM,https://mdcomputers.in/product/geil-orion-v-32gb-ddr5-gvg532gb5600c38asc,48940
+2026-12-08,RAM,DDR5 32GB 6000,G.Skill,G.Skill Ripjaws S5 Matte Black 32GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-32gb-ddr5-f5-6000j3636f32gx1-rs5k,57099
+2026-12-08,SSD,1000GB Gen4,Kingston,Kingston NV3 1TB NVMe Gen4 SSD,https://mdcomputers.in/product/kingston-nv3-1tb-ssd-snv3s-1000g,16040
+2026-12-08,SSD,500GB Gen4,Wd,WD Black SN7100 NVMe 500GB Gen4 SSD,https://mdcomputers.in/product/wd-black-sn7100-500gb-nvme-ssd-wds500g4x0e,13100
+2026-12-08,SSD,512GB Gen3,Evm,EVM 512GB NVMe Gen3 SSD,https://mdcomputers.in/product/evm-512gb-nvme-ssd,7480
+2026-12-08,SSD,1000GB Gen4,Crucial,Crucial E100 1TB NVMe Gen4 SSD,https://mdcomputers.in/product/crucial-e100-1tb-nvme-ssd-ct1000e100ssd8,15160
+2026-12-08,SSD,1000GB Gen4,Adata,Adata XPG Gammix S70 Blade 1TB M.2 NVMe Gen4 Internal SSD,https://mdcomputers.in/product/adata-xpg-gammix-s70-blade-nvme-ssd-agammixs70b-1t-cs,20360
+2026-12-08,SSD,2000GB NVMe,Samsung,SAMSUNG 990 EVO Plus 2TB M.2 NVMe SSD,https://mdcomputers.in/product/samsung-990-evo-plus-2tb-nvme-ssd-mz-v9s2t0bw,41120
+2026-12-08,SSD,2000GB Gen5,Crucial,Crucial T705 2TB NVMe Gen5 SSD,https://mdcomputers.in/product/crucial-t705-2tb-nvme-ssd-ct2000t705ssd3,44140
+2026-12-08,SSD,2000GB Gen4,Samsung,Samsung 990 Pro 2TB M.2 NVMe Gen4 SSD,https://mdcomputers.in/product/samsung-990-pro-2tb-nvme-ssd-mz-v9p2t0bw,48860
+2026-12-08,CPU Cooler,Air dual-tower,Ant,Ant Esports ICE-C621 ARGB 120mm Dual Tower CPU Air Cooler,https://mdcomputers.in/product/ant-esports-ice-c621-cpu-air-cooler,2650
+2026-12-08,CPU Cooler,Air,Cooler,Cooler Master Hyper 212 3DHP ARGB 120mm CPU Air Cooler,https://mdcomputers.in/product/cooler-master-hyper-212-3dhp-cpu-air-cooler-may-t2hp-217pa-r1,2900
+2026-12-08,CPU Cooler,Air,Cooler,Cooler Master V4 Alpha 3DHP 120mm CPU Air Cooler,https://mdcomputers.in/product/cooler-master-v4-alpha-3dhp-cpu-air-cooler-maz-t2hp-217pk-r1,3800
+2026-12-08,CPU Cooler,Liquid,Thermaltake,Thermaltake TH360 V3 ARGB Sync Snow CPU Liquid Cooler,https://mdcomputers.in/product/thermaltake-th360-v3-snow-liquid-cooler-cl-w468-pl12sw-a,7910
+2026-12-08,CPU Cooler,Liquid,Thermaltake,Thermaltake LA360-S ARGB 360mm CPU Liquid Cooler,https://mdcomputers.in/product/thermaltake-la-s-360mm-liquid-cooler-cl-w462-pl12sw-a,8090
+2026-12-08,CPU Cooler,Liquid,Thermaltake,Thermaltake LB360-S ARGB 360mm CPU Liquid Cooler With LCD Display,https://mdcomputers.in/product/thermaltake-lb360-s-liquid-cooler-cl-w499-pl12sw-a,8210
+2026-12-08,CPU Cooler,Liquid,Thermaltake,Thermaltake LB360-S ARGB 360mm White CPU Liquid Cooler With LCD Display,https://mdcomputers.in/product/thermaltake-lb360-s-wh-liquid-cooler-cl-w500-pl12sw-a,8390
+2026-12-08,CPU Cooler,Liquid,Thermaltake,Thermaltake TH360 V3 ARGB Sync 360mm CPU Liquid Cooler,https://mdcomputers.in/product/thermaltake-th360-v3-argb-liquid-cooler-cl-w466-pl12sw-a,8390
+2026-12-08,Power Supply,650W Bronze,Coconut,Coconut SM70 X650 Bronze 650 Watt White SMPS,https://mdcomputers.in/product/coconut-sm70-x650-bronze-white-smps,3320
+2026-12-08,Power Supply,650W Bronze,Dawg,Dawg P650B Bronze 650 Watt SMPS,https://mdcomputers.in/product/dawg-p650b-bronze-smps,4019
+2026-12-08,Power Supply,550W Gold,Ant,Ant Esports FG550 V2 Gold 550 Watt Fully Modular SMPS,https://mdcomputers.in/product/ant-esports-fg550-v2-gold-modular-smps,4100
+2026-12-08,Power Supply,750W Bronze,Thermaltake,Thermaltake Smart BX1 750W 80 Plus Bronze SMPS,https://mdcomputers.in/product/thermaltake-smart-bx1-bronze-smps-ps-spd-0750nnsabe-1,5720
+2026-12-08,Power Supply,750W Unrated,Thermaltake,Thermaltake Toughpower GT 750 Watt ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gt-750w-gold-atx-3-1-smps,7850
+2026-12-08,Power Supply,850W Gold,Thermaltake,Thermaltake Toughpower GF A3 Gold 850 Watt ATX 3.0 Fully Modular SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd-0850fnfagd-h,8906
+2026-12-08,Power Supply,850W Gold,Thermaltake,Thermaltake Toughpower GT 850 Watt Gold ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gt-850w-atx-3-1-gold-smps,8930
+2026-12-08,Power Supply,850W Gold,Thermaltake,Thermaltake ToughPower GF A3 Gold 850 Watt ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gf-a3-850w-gold-atx-3-1-modular-smps,9230
+2026-12-08,Power Supply,850W Gold,Thermaltake,Thermaltake ToughPower GF A3 Snow Gold 850 Watt ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gf-a3-snow-850w-gold-modular-smps,9470
+2026-12-08,Power Supply,1250W Gold,Cooler,Cooler Master MWE Gold 1250 Watt V2 ATX 3.1 Fully Modular Smps,https://mdcomputers.in/product/cooler-master-mwe-gold-1250-v2-modular-smps-mpe-c501-afcag-3ein,21000
+2026-12-08,Power Supply,1650W Gold,Thermaltake,Thermaltake Toughpower GF3 1650W TT Premium Edition ATX 3.0 SMPS - 1650 Watt 80 Plus Gold SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd1650fnfagd-4,28820
+2026-12-08,Power Supply,2000W Platinum,Thermaltake,Thermaltake Toughpower i2000w Platinum ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/thermaltake-toughpower-i2000w-platinum-smps,45400
+2026-12-08,Case,Mid Tower ATX,Ant,Ant Esports Crystal ARC Pro ATX Mid Tower Case,https://mdcomputers.in/product/ant-esports-crystal-arc-pro-mid-tower-cabinet,9300
+2026-12-08,Case,Mid Tower ATX,Thermaltake,Thermaltake H550 TG ARGB ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-h550-tg-mid-tower-cabinet-ca-1p4-00m1wn-00,7199
+2026-12-08,Case,Mid Tower ATX,Ant,Ant Esports Si26 ATX Mid Tower Case,https://mdcomputers.in/product/ant-esports-si26-mid-tower-cabinet,2100
+2026-12-08,Case,Mid Tower ATX,Ant,Ant Value VM40 ATX Mid Tower Case,https://mdcomputers.in/product/ant-value-vm40-mid-tower-cabinet,2900
+2026-12-08,Case,Mid Tower ATX,Ant,Ant Value CV100 White ATX Mid Tower PC Case,https://mdcomputers.in/product/ant-value-cv100-white-mid-tower-cabinet,2950
+2026-12-08,Case,Mini Tower M-ATX,Ant,Ant Value VM7P M-ATX Mini Tower Case with Smps,https://mdcomputers.in/product/ant-value-vm7p-mini-tower-cabinet-with-eco-500s-smps,3059
+2026-12-08,Case,Mid Tower E-ATX,Ant,Ant Esports EVO 360 Lite ARGB E-ATX Mid Tower Case,https://mdcomputers.in/product/ant-esports-evo-360-lite-mid-tower-cabinet,3750
+2026-12-08,Case,Mid Tower ATX,Thermaltake,Thermaltake S200 TG ARGB White ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-s200-tg-mid-tower-cabinet-ca-1x2-00m6wn-00,5199
+2026-12-08,Case,Mid Tower E-ATX,Thermaltake,Thermaltake View 270 TG ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-270-white-mid-tower-cabinet,5299
+2026-12-08,Case,Mid Tower E-ATX,Ant,Ant Esports MeshX360 ARGB E-ATX Mid Tower Case,https://mdcomputers.in/product/ant-esports-meshx360-mid-tower-cabinet,5300
+2026-12-08,Case,Mid Tower E-ATX,Thermaltake,Thermaltake H570 TG ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-h570-tg-mid-tower-cabinet-ca-1t9-00m6wn-01,5400
+2026-12-08,Case,Mid Tower E-ATX,Thermaltake,Thermaltake View 270 Plus TG ARGB E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-270-plus-tg-mid-tower-cabinet-ca-1y7-00m1wn-01,5420
+2026-12-08,Case,Mini Tower M-ATX,Deepcool,DeepCool CH160 Plus M-ATX Mini Tower Case,https://mdcomputers.in/product/deepcool-ch160-plus-mini-tower-cabinet-r-ch160-bkngm0-g,5560
+2026-12-08,Case,Mid Tower E-ATX,Thermaltake,Thermaltake View 270 Plus TG ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-270-plus-tg-white-mid-tower-cabinet,5600
+2026-12-08,Case,Mini Tower M-ATX,Deepcool,DeepCool CH160 Plus White M-ATX Mini Tower Case,https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g,5840
+2026-12-08,Case,Mid Tower E-ATX,Lian,Lian Li Lancool 217 Wood White E-ATX Mid Tower Case,https://mdcomputers.in/product/lian-li-lancool-217-mid-tower-cabinet-g99-lan217w-in,12400
+2026-12-08,Case,Mid Tower E-ATX,Cooler,Cooler Master MasterFrame 600 Mesh ARGB Silver E-ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-600-mesh-silver-mid-tower-cabinet,18000
+2026-12-08,Case,Mid Tower E-ATX,Cooler,Cooler Master MasterFrame 600 E-ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-600-mid-tower-cabinet-mf600-kgnn-s00,19800
+2026-12-08,Case,Mid Tower E-ATX,Asus,Asus ROG Strix Helios II White E-ATX Mid Tower Case,https://mdcomputers.in/product/asus-rog-strix-helios-ii-white-mid-tower-cabinet,32499
+2026-12-08,Case,Full Tower E-ATX,Cooler,Cooler Master Cosmos Alpha E-ATX Full Tower Case,https://mdcomputers.in/product/cooler-master-cosmos-alpha-mid-tower-cabinet-c700-kgnn-s00,33000
