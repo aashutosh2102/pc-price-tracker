@@ -5556,3 +5556,104 @@ date,category,key,brand,name,url,price
 2026-12-09,Case,Full Tower,Thermaltake,Thermaltake AX500 SSI-EEB Full Tower Case,https://mdcomputers.in/product/thermaltake-ax500-full-tower-cabinet-ca-11d-00f1wn-00,15880
 2026-12-09,Case,Full Tower,Thermaltake,Thermaltake AX700 TG Workstation Super Tower Case,https://mdcomputers.in/product/thermaltake-ax700-tg-super-tower-cabinet,30400
 2026-12-09,Case,Full Tower E-ATX,Cooler,Cooler Master HAF 700 EVO ARGB Titanium Grey E-ATX Full Tower Case,https://mdcomputers.in/product/cooler-master-haf-evo-full-tower-cabinet-h700e-ignn-s00,48000
+2026-12-10,CPU,Core i3-10105F,Intel,Intel Core I3-10105F Processor,https://mdcomputers.in/product/intel-i3-10105f-bx8070110105f-desktop-processor,9100
+2026-12-10,CPU,Core i3-14100F,Intel,Intel Core i3-14100F Processor,https://mdcomputers.in/product/intel-i3-14100f-bx8071514100f-desktop-processor,10400
+2026-12-10,CPU,Core i3-12100F,Intel,Intel Core i3-12100F Processor,https://mdcomputers.in/product/intel-core-i3-12100f-bx8071512100f-desktop-processor,10500
+2026-12-10,CPU,Core Ultra 5 225F,Intel,Intel Core Ultra 5 225F Processor,https://mdcomputers.in/product/intel-ultra-5-225f-bx80768225f-desktop-processor,13000
+2026-12-10,CPU,Core i5-10400F,Intel,Intel Core i5-10400F Processor,https://mdcomputers.in/product/intel-i5-10400f-bx8070110400f-desktop-processor,13250
+2026-12-10,CPU,Core i3-12100,Intel,Intel Core i3-12100 Processor,https://mdcomputers.in/product/intel-i3-12100-bx8071512100-desktop-processor,13500
+2026-12-10,CPU,Core i5-12400F,Intel,Intel Core i5-12400F Processor,https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor,13800
+2026-12-10,CPU,Core i3-14100,Intel,Intel Core i3-14100 Processor,https://mdcomputers.in/product/intel-i3-14100-bx8071514100-desktop-processor,14000
+2026-12-10,CPU,Core i5-10400,Intel,Intel Core i5-10400 Processor,https://mdcomputers.in/product/intel-i5-10400-bx8070110400-desktop-processor,14700
+2026-12-10,CPU,Core i5-14400F,Intel,Intel Core i5-14400F Processor,https://mdcomputers.in/product/intel-i5-14400f-bx8071514400f-desktop-processor,15300
+2026-12-10,CPU,Core i5-13400F,Intel,Intel Core i5-13400F Processor,https://mdcomputers.in/product/intel-i5-13400f-bx8071513400f-desktop-processor,16800
+2026-12-10,CPU,Core Ultra 5 225,Intel,Intel Core Ultra 5 225 Processor,https://mdcomputers.in/product/intel-ultra-5-225-bx80768225-desktop-processor,18900
+2026-12-10,CPU,Ryzen 5 9600X,Amd,AMD Ryzen 5 9600X Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-5-9600x-100-100001405wof-desktop-processor,19100
+2026-12-10,CPU,Core i5-12400,Intel,Intel Core i5-12400 Desktop Processor,https://mdcomputers.in/product/intel-core-i5-12400-bx8071512400-desktop-processor,19200
+2026-12-10,CPU,Core i5-13400,Intel,Intel Core i5-13400 Processor,https://mdcomputers.in/product/intel-i5-13400-bx8071513400-desktop-processor,19700
+2026-12-10,CPU,Core Ultra 5 245KF,Intel,Intel Core Ultra 5 245KF Processor,https://mdcomputers.in/product/intel-ultra-5-245kf-bx80768245kf-desktop-processor,20150
+2026-12-10,CPU,Ryzen 5 5600,Amd,AMD Ryzen 5 5600 Processor,https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor,20449
+2026-12-10,CPU,Ryzen 5 5600GT,Amd,AMD Ryzen 5 5600GT Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor,20900
+2026-12-10,CPU,Core Ultra 5 250KF,Intel,Intel Core Ultra 5 250KF Plus Processor,https://mdcomputers.in/product/intel-ultra-5-250kf-plus-bx80768250kf-desktop-processor,21900
+2026-12-10,CPU,Core Ultra 5 250K,Intel,Intel Core Ultra 5 250K Plus Processor,https://mdcomputers.in/product/intel-ultra-5-250k-plus-bx80768250k-desktop-processor,22600
+2026-12-10,CPU,Core i5-14500,Intel,Intel Core i5-14500 Processor,https://mdcomputers.in/product/intel-i5-14500-bx8071514500-desktop-processor,24400
+2026-12-10,CPU,Ryzen 7 9700X,Amd,AMD Ryzen 7 9700X Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-7-9700x-100-100001404wof-desktop-processor,27200
+2026-12-10,CPU,Core i5-14600K,Intel,Intel Core i5-14600K Processor,https://mdcomputers.in/product/intel-i5-14600k-bx8071514600k-desktop-processor,28400
+2026-12-10,CPU,Core Ultra 7 265KF,Intel,Intel Core Ultra 7 265KF Processor,https://mdcomputers.in/product/intel-ultra-7-265kf-bx80768265kf-desktop-processor,28800
+2026-12-10,CPU,Core i7-12700F,Intel,Intel Core i7-12700F Processor,https://mdcomputers.in/product/intel-i7-12700f-bx8071512700f-desktop-processor,30200
+2026-12-10,CPU,Core i7-12700,Intel,Intel Core i7-12700 Processor,https://mdcomputers.in/product/intel-i7-12700-bx8071512700-desktop-processor,30700
+2026-12-10,CPU,Core i7-12700KF,Intel,Intel Core i7-12700KF Processor,https://mdcomputers.in/product/intel-i7-12700kf-bx8071512700kf-desktop-processor,31000
+2026-12-10,CPU,Core Ultra 7 265K,Intel,Intel Core Ultra 7 265K Processor,https://mdcomputers.in/product/intel-ultra-7-265k-bx80768265k-desktop-processor,31100
+2026-12-10,CPU,Core i7-14700F,Intel,Intel Core i7-14700F Processor,https://mdcomputers.in/product/intel-i7-14700f-bx8071514700f-desktop-processor,32000
+2026-12-10,CPU,Core i7-12700K,Intel,Intel Core i7-12700K Processor,https://mdcomputers.in/product/intel-i7-12700k-bx8071512700k-desktop-processor,32700
+2026-12-10,CPU,Core Ultra 7 270K,Intel,Intel Core Ultra 7 270K Plus Processor,https://mdcomputers.in/product/intel-ultra-7-270k-plus-bx80768270k-desktop-processor,33700
+2026-12-10,CPU,Core i7-14700,Intel,Intel Core i7-14700 Processor,https://mdcomputers.in/product/intel-i7-14700-bx8071514700-desktop-processor,34000
+2026-12-10,CPU,Core i7-14700KF,Intel,Intel Core i7-14700KF Processor,https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor,38900
+2026-12-10,CPU,Core i7-14700K,Intel,Intel Core i7-14700K Processor,https://mdcomputers.in/product/intel-i7-14700k-bx8071514700k-desktop-processor,43300
+2026-12-10,CPU,Core i9-14900KF,Intel,Intel Core i9-14900KF Processor,https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor,45100
+2026-12-10,CPU,Core i9-14900K,Intel,Intel Core i9-14900K Processor,https://mdcomputers.in/product/intel-i9-14900k-bx8071514900k-desktop-processor,46100
+2026-12-10,CPU,Ryzen 7 9850X3D,Amd,AMD Ryzen 7 9850X3D Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-7-9850x3d-100-100001973wof-desktop-processor,52800
+2026-12-10,CPU,Core Ultra 9 285K,Intel,Intel Core Ultra 9 285K Processor,https://mdcomputers.in/product/intel-ultra-9-285k-bx80768285k-desktop-processor,55300
+2026-12-10,GPU,GTX 1650,Nextron,Nextron GTX1650 4GB GDDR6 Graphics Card,https://mdcomputers.in/product/nextron-graphics-card-gtx1650-4gb,16147
+2026-12-10,GPU,RTX 3050 8GB,Inno3D,Inno3d RTX 3050 Twin X2 8GB Graphics Card,https://mdcomputers.in/product/inno3d-twin-x2-graphics-card-rtx-3050-n30502-08d6-1711va41,37510
+2026-12-10,GPU,RTX 3060 12GB,Msi,MSI RTX 3060 Ventus 2X OC LHR 12GB Gaming Graphics Card,https://mdcomputers.in/product/msi-ventus-graphics-card-rtx-3060-2x-12g-oc-lhr,52999
+2026-12-10,GPU,RTX 5080,Msi,MSI RTX 5080 Ventus 3X OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-ventus-3x-oc-graphics-card-g5080-16v3c,277330
+2026-12-10,Motherboard,H810 mATX,Gigabyte,Gigabyte H810M K DDR5 M-ATX Motherboard,https://mdcomputers.in/product/gigabyte-h810m-k-motherboard,8200
+2026-12-10,Motherboard,B550 mATX,Gigabyte,Gigabyte B550M DS3H AC R2 M-ATX Motherboard,https://mdcomputers.in/product/gigabyte-b550m-ds3h-ac-r2-motherboard,10650
+2026-12-10,Motherboard,B760 mATX,Msi,MSI B760M Gaming Plus WIFI DDR5 Motherboard,https://mdcomputers.in/product/msi-b760m-gaming-plus-wifi-motherboard,16850
+2026-12-10,Motherboard,Z890 ATX,Msi,MSI Pro Z890-S WIFI6E ATX Motherboard,https://mdcomputers.in/product/msi-pro-z890-s-wifi6e-motherboard,24000
+2026-12-10,Motherboard,Z890 ATX,Msi,MSI Pro Z890-A WIFI Motherboard,https://mdcomputers.in/product/msi-pro-z890-a-wifi-motherboard,29000
+2026-12-10,RAM,DDR5 16GB 5600,Adata,ADATA XPG ARMAX RGB 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-armax-rgb-ddr5-16gb-ax5u5600c4616g-samrbk,24825
+2026-12-10,RAM,DDR5 16GB 6000,Kingston,Kingston Fury Beast RGB 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-16gb-ddr5-kf560c30bbea-16,34999
+2026-12-10,RAM,DDR5 32GB 5200,Corsair,Corsair Vengeance 32GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-cmk32gx5m1b5200c40,48299
+2026-12-10,RAM,DDR5 32GB 6000,Teamgroup,TeamGroup T-Force Delta RGB 32GB 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-ff3d532g6000hc38a01,52240
+2026-12-10,RAM,DDR5 32GB kit 6000,Klevv,Klevv FIT V 32GB (16GBx2) 6000MHz CL28 DDR5 RAM,https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l,59750
+2026-12-10,SSD,2000GB Gen5,Crucial,Crucial P510 2TB NVMe Gen5 SSD,https://mdcomputers.in/product/crucial-p510-2tb-nvme-ssd-ct2000p510ssd8,37899
+2026-12-10,SSD,2000GB Gen5,Wd,WD Black SN8100 2TB NVMe Gen5 SSD,https://mdcomputers.in/product/wd-black-sn8100-2tb-nvme-ssd-wds200t1x0m,51980
+2026-12-10,SSD,256GB Gen3,Evm,EVM 256GB NVMe Gen3 SSD,https://mdcomputers.in/product/evm-256gb-nvme-ssd,4420
+2026-12-10,SSD,256GB SATA,Evm,EVM 256GB Sata SSD,https://mdcomputers.in/product/evm-256gb-2-5-inch-ssd,3099
+2026-12-10,SSD,128GB SATA,Evm,EVM 128GB SATA SSD,https://mdcomputers.in/product/evm-128gb-2-5-inch-ssd,1879
+2026-12-10,SSD,128GB Gen3,Evm,EVM 128GB NVMe Gen3 SSD,https://mdcomputers.in/product/evm-128gb-nvme-ssd,2800
+2026-12-10,SSD,250GB Gen3,Wd,WD Green SN350 NVMe 250GB Gen3 SSD,https://mdcomputers.in/product/wd-green-sn350-250gb-nvme-ssd-wds250g2g0c,7160
+2026-12-10,SSD,250GB SATA,Wd,"WD Blue SA510 SSD, 250GB",https://mdcomputers.in/product/wd-blue-sa510-250gb-ssd-wds250g3b0a,7399
+2026-12-10,SSD,1000GB SATA,Evm,EVM 1TB SATA SSD,https://mdcomputers.in/product/evm-1tb-sata-ssd-evm25,9999
+2026-12-10,SSD,512GB SATA,Kingston,Kingston KC600 SATA Rev 3.0 512GB SSD,https://mdcomputers.in/product/kingston-kc600-512gb-ssd-skc600-512g,16280
+2026-12-10,SSD,500GB SATA,Samsung,Samsung 870 EVO 500GB SSD,https://mdcomputers.in/product/samsung-870-evo-500gb-ssd-mz-77e500bw,20050
+2026-12-10,SSD,1000GB Gen5,Adata,Adata XPG Mars 980 Blade 1TB NVMe Gen5 SSD,https://mdcomputers.in/product/adata-mars-980-blade-1tb-nvme-ssd-smar-980b-1tcs,21560
+2026-12-10,SSD,2000GB NVMe,Samsung,SAMSUNG 990 EVO Plus 2TB M.2 NVMe SSD,https://mdcomputers.in/product/samsung-990-evo-plus-2tb-nvme-ssd-mz-v9s2t0bw,40880
+2026-12-10,SSD,2000GB Gen5,Adata,Adata XPG Mars 980 Blade 2TB NVMe Gen5 SSD,https://mdcomputers.in/product/adata-mars-980-blade-2tb-nvme-ssd-smar-980b-2tcs,41740
+2026-12-10,SSD,2000GB Gen5,Crucial,Crucial T705 2TB NVMe Gen5 SSD,https://mdcomputers.in/product/crucial-t705-2tb-nvme-ssd-ct2000t705ssd3,43899
+2026-12-10,SSD,2000GB Gen5,Samsung,Samsung 9100 PRO 2TB NVMe Gen5 SSD,https://mdcomputers.in/product/samsung-9100-pro-2tb-nvme-ssd-mz-vap2t0bw,51980
+2026-12-10,SSD,4000GB Gen5,Samsung,Samsung 9100 PRO 4TB NVMe Gen5 SSD,https://mdcomputers.in/product/samsung-9100-pro-4tb-nvme-ssd-mz-vap4t0bw,103995
+2026-12-10,CPU Cooler,Air,Ant,Ant Esports ICE-C400 120mm CPU Air Cooler with Rainbow LED,https://mdcomputers.in/product/ant-esports-ice-c400-cpu-air-cooler,1100
+2026-12-10,CPU Cooler,Air,Ant,Ant Esports ICE-C612 V2 ARGB 120mm CPU Air Cooler,https://mdcomputers.in/product/ant-esports-ice-c612-v2-cpu-air-cooler,1570
+2026-12-10,CPU Cooler,Air,Ant,Ant Esports V4 Digital ARGB 90mm CPU Air Cooler,https://mdcomputers.in/product/ant-esports-v4-digital-argb-cpu-air-cooler,2081
+2026-12-10,CPU Cooler,Air,Be,Be Quiet Pure Rock 3 120mm PWM CPU Air Cooler,https://mdcomputers.in/product/be-quiet-pure-rock-3-cpu-air-cooler,4075
+2026-12-10,CPU Cooler,Air,Be,Be Quiet Pure Rock 3 LX 120mm PWM CPU Air Cooler,https://mdcomputers.in/product/be-quiet-pure-rock-3-lx-cpu-air-cooler,4220
+2026-12-10,CPU Cooler,Liquid 360mm,Ant,Ant Esports ICE-360 ARGB 360mm CPU Liquid Cooler,https://mdcomputers.in/product/ant-esports-ice-360mm-liquid-cooler,4800
+2026-12-10,CPU Cooler,Liquid 360mm,Ant,Ant Esports ICE Infinite 360 V2 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/ant-esports-ice-infinite-360-v2-argb-liquid-cooler,5100
+2026-12-10,CPU Cooler,Air dual-tower,Be,Be Quiet Pure Rock Pro 3 Dual Tower 120mm CPU Air Cooler,https://mdcomputers.in/product/bequiet-pure-rock-pro-3-dual-tower-cpu-air-cooler,5250
+2026-12-10,CPU Cooler,Liquid 240mm,Ant,Ant Esports ICE-Glow 240 ARGB 240mm CPU Liquid Cooler (White),https://mdcomputers.in/product/ant-esports-ice-glow-240mm-white-liquid-cooler,6600
+2026-12-10,CPU Cooler,Air dual-tower,Be,Be Quiet Pure Rock Pro 3 LX 120mm PWM Dual Tower ARGB CPU Air Cooler,https://mdcomputers.in/product/bequiet-pure-rock-pro-3-lx-argb-dual-tower-cpu-air-cooler,6810
+2026-12-10,CPU Cooler,Liquid,Msi,MSI MAG Coreliquid A13 ARGB 360mm White CPU Liquid Cooler,https://mdcomputers.in/product/msi-mag-coreliquid-360mm-liquid-cooler-a13-360-white,7550
+2026-12-10,CPU Cooler,Air,Noctua,Noctua NH-D12L Chromax 120mm CPU Air Cooler,https://mdcomputers.in/product/noctua-nh-d12l-chromax-black-cpu-air-cooler,10400
+2026-12-10,CPU Cooler,Air,Be,Be Quiet Dark Rock 6 PWM 135mm CPU Air Cooler,https://mdcomputers.in/product/bequiet-dark-rock-6-135mm-cpu-air-cooler,10550
+2026-12-10,CPU Cooler,Liquid,Be,Be Quiet Pure Loop 3 360mm CPU Liquid Cooler,https://mdcomputers.in/product/bequiet-pure-loop-3-360mm-cpu-liquid-cooler,12130
+2026-12-10,CPU Cooler,Liquid,Be,Be Quiet Pure Loop 3 LX 360mm ARGB CPU Liquid Cooler,https://mdcomputers.in/product/bequiet-pure-loop-3-lx-360mm-argb-cpu-liquid-cooler,13850
+2026-12-10,CPU Cooler,Liquid 420mm,Asus,Asus ProArt LC 420 CPU Liquid Cooler,https://mdcomputers.in/product/asus-proart-lc-420mm-liquid-cooler,26601
+2026-12-10,CPU Cooler,Liquid,Asus,Asus ROG Ryuo IV SLC 360mm ARGB CPU Liquid Cooler with Curved Display,https://mdcomputers.in/product/asus-rog-ryuo-iv-slc-360mm-argb-cpu-liquid-cooler,32250
+2026-12-10,CPU Cooler,Liquid 360mm,Asus,Asus ROG Ryujin III 360 ARGB Extreme 360mm CPU Liquid Cooler,https://mdcomputers.in/product/asus-rog-ryujin-iii-extreme-360mm-liquid-cooler,35150
+2026-12-10,CPU Cooler,Liquid 360mm,Asus,Asus ROG Ryujin III 360 ARGB Extreme White 360mm CPU Liquid Cooler,https://mdcomputers.in/product/asus-rog-ryujin-iii-extreme-white-edition-360mm-liquid-cooler,36450
+2026-12-10,Power Supply,500W Unrated,Ant,Ant Esports VS500L SMPS,https://mdcomputers.in/product/ant-esports-vs500l-smps,2130
+2026-12-10,Power Supply,650W Bronze,Dawg,Dawg P650B Bronze 650 Watt SMPS,https://mdcomputers.in/product/dawg-p650b-bronze-smps,4110
+2026-12-10,Power Supply,750W Unrated,Ant,Ant Esports FG750 V2 750 Watt Fully Modular SMPS,https://mdcomputers.in/product/ant-esports-fg750-v2-gold-modular-smps,5949
+2026-12-10,Power Supply,1200W Gold,Deepcool,Deepcool Gamer Storm PN1200M Gold ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/deepcool-pn1200m-gold-modular-smps-r-pnc00m-fc0b-jgin,15500
+2026-12-10,Case,Mini Tower M-ATX,Ant,Ant Value VM7P M-ATX Mini Tower Case with Smps,https://mdcomputers.in/product/ant-value-vm7p-mini-tower-cabinet-with-eco-500s-smps,3130
+2026-12-10,Case,Mid Tower E-ATX,Thermaltake,Thermaltake View 270 TG ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-270-white-mid-tower-cabinet,5259
+2026-12-10,Case,Mid Tower E-ATX,Thermaltake,Thermaltake H570 TG ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-h570-tg-mid-tower-cabinet-ca-1t9-00m6wn-01,5899
+2026-12-10,Case,Mid Tower ATX,Antec,Antec CX700 ARGB White ATX Mid Tower Case,https://mdcomputers.in/product/antec-cx700-argb-white-mid-tower-cabinet,6600
+2026-12-10,Case,Mid Tower ATX,Cooler,Cooler Master MasterBox MB520 Mesh ARGB ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterbox-mid-tower-cabinet-mb520-kgnn-s00,7750
+2026-12-10,Case,Full Tower E-ATX,Cougar,Cougar MX600 RGB E-ATX Full Tower Case,https://mdcomputers.in/product/cougar-mx600-rgb-full-tower-cabinet,11100
+2026-12-10,Case,Mid Tower ATX,Thermaltake,Thermaltake The Tower 600 Snow White ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-the-tower-600-mid-tower-cabinet-ca-1z1-00m6wn-00,13699
+2026-12-10,Case,Mid Tower ATX,Cooler,Cooler Master MasterFrame 360 Stage LCD ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-360-stage-lcd-mid-tower-cabinet,24000
+2026-12-10,Case,Mid Tower E-ATX,Asus,Asus ROG Strix Helios II White E-ATX Mid Tower Case,https://mdcomputers.in/product/asus-rog-strix-helios-ii-white-mid-tower-cabinet,33800
