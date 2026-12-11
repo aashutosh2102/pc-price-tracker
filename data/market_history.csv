@@ -5657,3 +5657,171 @@ date,category,key,brand,name,url,price
 2026-12-10,Case,Mid Tower ATX,Thermaltake,Thermaltake The Tower 600 Snow White ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-the-tower-600-mid-tower-cabinet-ca-1z1-00m6wn-00,13699
 2026-12-10,Case,Mid Tower ATX,Cooler,Cooler Master MasterFrame 360 Stage LCD ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-360-stage-lcd-mid-tower-cabinet,24000
 2026-12-10,Case,Mid Tower E-ATX,Asus,Asus ROG Strix Helios II White E-ATX Mid Tower Case,https://mdcomputers.in/product/asus-rog-strix-helios-ii-white-mid-tower-cabinet,33800
+2026-12-11,CPU,Ryzen 5 5500F,Amd,AMD Ryzen 5 5500F Processor,https://mdcomputers.in/product/amd-ryzen-5-5500f-100-100001905box-desktop-processor,10000
+2026-12-11,CPU,Core i3-12100F,Intel,Intel Core i3-12100F Processor,https://mdcomputers.in/product/intel-core-i3-12100f-bx8071512100f-desktop-processor,10199
+2026-12-11,CPU,Core Ultra 5 225F,Intel,Intel Core Ultra 5 225F Processor,https://mdcomputers.in/product/intel-ultra-5-225f-bx80768225f-desktop-processor,12980
+2026-12-11,CPU,Ryzen 5 5600,Amd,AMD Ryzen 5 5600 Processor,https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor,13079
+2026-12-11,CPU,Ryzen 5 8500G,Amd,AMD Ryzen 5 8500G Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-5-8500g-100-100000931box-desktop-processor,14900
+2026-12-11,CPU,Core i5-14400,Intel,Intel Core i5-14400 Processor,https://mdcomputers.in/product/intel-i5-14400-bx8071514400-desktop-processor,18000
+2026-12-11,CPU,Core i5-14500,Intel,Intel Core i5-14500 Processor,https://mdcomputers.in/product/intel-i5-14500-bx8071514500-desktop-processor,24100
+2026-12-11,CPU,Core Ultra 7 270K,Intel,Intel Core Ultra 7 270K Plus Processor,https://mdcomputers.in/product/intel-ultra-7-270k-plus-bx80768270k-desktop-processor,33500
+2026-12-11,CPU,Ryzen 9 7900X,Amd,AMD Ryzen 9 7900X Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-9-7900x-100-100000589wof-desktop-processor,33599
+2026-12-11,CPU,Ryzen 7 7700X3D,Amd,AMD Ryzen 7 7700X3D Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-7-7700x3d-100-100002235wof-desktop-processor,35599
+2026-12-11,CPU,Core i7-14700KF,Intel,Intel Core i7-14700KF Processor,https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor,38099
+2026-12-11,CPU,Ryzen 9 9950X3D,Amd,AMD Ryzen 9 9950X3D Processor,https://mdcomputers.in/product/amd-ryzen-9-9950x3d-100-100000719wof-desktop-processor,70300
+2026-12-11,GPU,RX 580,Nextron,Nextron Nforce RX 580 8GB GDDR5 Graphics Card,https://mdcomputers.in/product/nextron-graphics-card-rx-580-8g,13740
+2026-12-11,GPU,GTX 1650,Nextron,Nextron GTX1650 4GB GDDR6 Graphics Card,https://mdcomputers.in/product/nextron-graphics-card-gtx1650-4gb,16749
+2026-12-11,GPU,RTX A400,Pny,PNY Quadro RTX A400 4GB Graphics Card,https://mdcomputers.in/product/pny-nvidia-quadro-graphics-card-a400-vcnrtxa400-sb,23368
+2026-12-11,GPU,RTX 3050 6GB,Asus,Asus Dual RTX 3050 OC Edition 6GB Gaming Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rtx3050-o6g,27581
+2026-12-11,GPU,RTX 3050 6GB,Asus,Asus RTX 3050 LP BRK OC 6GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-graphics-card-rtx3050-o6g-lp-brk,27581
+2026-12-11,GPU,RTX 3050 6GB,Zotac,ZOTAC Gaming GeForce RTX 3050 Twin Edge OC 6GB GDDR6 GPU,https://mdcomputers.in/product/zotac-rtx3050-twin-edge-oc-graphics-card-zt-a30510h-10l,29988
+2026-12-11,GPU,RTX 3050 8GB,Colorful,Colorful RTX 3050 Battle AX NB DUO V2-V 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/colorful-graphics-card-rtx-3050-battle-ax-nb-duo-8gb-v2-v,36608
+2026-12-11,GPU,RTX 3050 8GB,Inno3D,Inno3d RTX 3050 Twin X2 8GB Graphics Card,https://mdcomputers.in/product/inno3d-twin-x2-graphics-card-rtx-3050-n30502-08d6-1711va41,38413
+2026-12-11,GPU,RTX 3050 8GB,Gigabyte,Gigabyte RTX 3050 Windforce OC V2 8GB Gaming Graphics Card,https://mdcomputers.in/product/gigabyte-windforce-graphics-card-gv-n3050wf2ocv2-8gd,39015
+2026-12-11,GPU,RX 7600,Asus,ASUS Dual RX 7600 EVO OC 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rx7600-o8g-evo,41422
+2026-12-11,GPU,RX 7600,Gigabyte,Gigabyte RX 7600 Gaming OC 8GB Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-r76gaming-oc-8gd,45033
+2026-12-11,GPU,RTX 5050,Inno3D,Inno3d RTX 5050 Twin X2 SFF 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/inno3d-rtx5050-twin-x2-graphics-card-n50502-08d6-174071n,45033
+2026-12-11,GPU,RTX 5050,Gigabyte,Gigabyte RTX 5050 Windforce OC 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/gigabyte-windforce-oc-graphics-card-gv-n5050wf2oc-8gd,46237
+2026-12-11,GPU,RTX 5050,Msi,MSI RTX 5050 Shadow 2X OC 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/msi-rtx-5050-8g-shadow-2x-graphics-card-g5050-8s2c,47440
+2026-12-11,GPU,RTX 3060 12GB,Colorful,Colorful RTX 3060 Battle AX Duo 12GB V2-V Graphics Card,https://mdcomputers.in/product/colorful-graphics-card-rtx-3060-battle-ax-duo-12gb-v2-v,48644
+2026-12-11,GPU,RTX 5050,Msi,MSI RTX 5050 Ventus 2X OC 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/msi-rtx-5050-ventus-2x-graphics-card-g5050-8v2c,48644
+2026-12-11,GPU,RTX 5050,Zotac,Zotac RTX 5050 Twin Edge OC 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5050-twin-edge-oc-graphics-card-zt-b50500h-10m,48644
+2026-12-11,GPU,RTX 5050,Zotac,Zotac Gaming RTX 5050 Twin Edge OC White 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5050-twin-edge-oc-white-graphics-card-zt-b50500q-10m,49848
+2026-12-11,GPU,RTX 4060,Gigabyte,Gigabyte RTX 4060 Gaming OC 8GB Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n4060gaming-oc-8gd,54662
+2026-12-11,GPU,RTX 5060,Inno3D,INNO3D RTX 5060 Twin X2 OC White SFF 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w,55866
+2026-12-11,GPU,RTX 5060,Msi,MSI RTX 5060 Shadow 2X OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-shadow-2x-oc-graphics-card-g5060-8s2c,56467
+2026-12-11,GPU,RTX 5060,Asus,ASUS Dual RTX 5060 OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rtx5060-o8g,57069
+2026-12-11,GPU,RTX 5060,Msi,MSI RTX 5060 Ventus 2X OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-ventus-2x-oc-graphics-card-g5060-8v2c,57069
+2026-12-11,GPU,RTX 5060,Msi,MSI RTX 5060 Ventus 2X OC V1 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-ventus-2x-oc-v1-graphics-card-g5060-8v2cv1,57069
+2026-12-11,GPU,RTX A1000,Nvidia,NVIDIA Quadro RTX A1000 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/nvidia-quadro-graphics-card-rtx-a1000-900-5g172-2580-000,57069
+2026-12-11,GPU,RTX 5060 Ti 8GB,Gigabyte,Gigabyte RTX 5060 Ti Windforce Max OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-rtx-5060-ti-windforce-gpu-gv-n506twf2max-oc-8gd,58273
+2026-12-11,GPU,RTX 5060,Zotac,ZOTAC RTX 5060 AMP 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5060-amp-graphics-card-zt-b50600f-10m,58273
+2026-12-11,GPU,RTX 5060,Msi,MSI RTX 5060 Ventus 2X OC White 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-ventus-2x-oc-graphics-card-g5060-8v2cw,58875
+2026-12-11,GPU,RTX 5060,Msi,MSI RTX 5060 Gaming OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-gaming-oc-graphics-card-g5060-8gc,59476
+2026-12-11,GPU,RTX 5060,Msi,MSI RTX 5060 Gaming OC V1 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-gaming-oc-v1-graphics-card-g5060-8gcv1,59476
+2026-12-11,GPU,RTX 5060 Ti 8GB,Msi,MSI RTX 5060 Ti Shadow 2X OC Plus 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-ti-shadow-2x-oc-plus-graphics-card-g506t-8s2cp,60680
+2026-12-11,GPU,RTX 5060 Ti 8GB,Gigabyte,Gigabyte RTX 5060 Ti Eagle OC Ice 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-rtx-5060-ti-eagle-graphics-card-gv-n506teagleoc-ice-8gd,63087
+2026-12-11,GPU,RTX 5060,Zotac,Zotac Gaming RTX 5060 AMP Core 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5060-amp-core-graphics-card-zt-b50600f2-10m,65494
+2026-12-11,GPU,RTX 5060 Ti 8GB,Gigabyte,Gigabyte RTX 5060 Ti Gaming OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n506tgaming-oc-8gd,66698
+2026-12-11,GPU,RTX 5060 Ti 8GB,Zotac,ZOTAC RTX 5060 Ti Twin Edge 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5060-ti-twin-edge-graphics-card-zt-b50610e-10m,66698
+2026-12-11,GPU,RTX 5060 Ti 8GB,Msi,MSI RTX 5060 Ti Inspire 2X OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-inspire-2x-oc-graphics-card-rtx-5060-ti-g506t-8i2c,67902
+2026-12-11,GPU,RTX 5060 Ti 8GB,Msi,MSI RTX 5060 Ti Ventus 2X OC Plus 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-ventus-graphics-card-rtx-5060-ti-2x-oc-plus-g506t-8v2cp,67902
+2026-12-11,GPU,RTX 5060 Ti 8GB,Msi,MSI RTX 5060 Ti Ventus 2X OC White Plus 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-ventus-graphics-card-rtx-5060-ti-2x-oc-wh-plus-g506t8v2cwp,69105
+2026-12-11,GPU,RTX 5060 Ti 8GB,Msi,MSI RTX 5060 Ti Ventus 3X OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-ventus-graphics-card-rtx-5060-ti-3x-oc-g506t-8v3c,70911
+2026-12-11,GPU,RTX 5060 Ti 8GB,Zotac,ZOTAC RTX 5060 Ti Twin Edge OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5060-ti-twin-edge-oc-graphics-card-zt-b50610h-10m,70911
+2026-12-11,GPU,RX 9060 XT 16GB,Asrock,ASRock RX 9060 XT Challenger OC 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asrock-challenger-graphics-card-rx9060xt-cl-16go,72716
+2026-12-11,GPU,RX 9070 GRE,Asus,ASUS Prime Radeon RX 9070 GRE EVO OC 12GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rx9070gre-o12g-evo,72716
+2026-12-11,GPU,RTX 5060 Ti 8GB,Asus,Asus T1 RTX 5060 Ti OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-t1-graphics-card-rtx5060ti-o8g-gaming,72716
+2026-12-11,GPU,RX 9060 XT 16GB,Asus,Asus Dual RX 9060 XT 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rx9060xt-16g,73920
+2026-12-11,GPU,RX 9060 XT 16GB,Gigabyte,Gigabyte RX 9060 XT Gaming OC 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-r9060xtgaming-oc-16gd,73920
+2026-12-11,GPU,RX 9060 XT 16GB,Asus,ASUS Prime RX 9060 XT OC Edition 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g,76327
+2026-12-11,GPU,RTX 2000,Nvidia,NVIDIA Quadro RTX 2000 Ada Generation 16GB Graphics Card,https://mdcomputers.in/product/nvidia-quadro-graphics-card-900-5g192-2541-000,90770
+2026-12-11,GPU,RTX 5060 Ti 16GB,Colorful,Colorful RTX 5060 Ti Battle AX DUO 16GB-V Graphics Card,https://mdcomputers.in/product/colorful-graphics-card-rtx-5060-ti-battle-ax-duo-16gb-v,99195
+2026-12-11,GPU,RTX 5060 Ti 16GB,Gigabyte,Gigabyte RTX 5060 Ti Windforce Max OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-rtx-5060-ti-windforce-gpu-gv-n506twf2max-oc-16gd,105213
+2026-12-11,GPU,RTX 5060 Ti 16GB,Msi,MSI RTX 5060 Ti Shadow 2X OC Plus 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-ti-shadow-2x-oc-plus-graphics-card-g506t-16s2cp,105815
+2026-12-11,GPU,RTX 5070,Msi,MSI RTX 5070 Shadow 2X OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5070-shadow-2x-oc-graphics-card-g5070-12s2c,107620
+2026-12-11,GPU,RX 9070 XT,Asrock,Asrock RX 9070 XT Challenger 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asrock-challenger-graphics-card-rx9070xt-cl-16g,108824
+2026-12-11,GPU,RTX 5070,Asus,Asus Dual RTX 5070 OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rtx5070-o12g,108824
+2026-12-11,GPU,RTX 5060 Ti 16GB,Msi,MSI RTX 5060 Ti Ventus 2X OC Plus 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-ti-ventus-2x-oc-graphics-card-g506t-16v2cp,108824
+2026-12-11,GPU,RTX 5070,Zotac,Zotac RTX 5070 Twin Edge 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5070-twin-edge-graphics-card-zt-b50700e-10p,108824
+2026-12-11,GPU,RTX 5070,Msi,MSI Geforce RTX 5070 Ventus 2X OC 12G GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5070-ventus-2x-oc-graphics-card-g5070-12v2c,110028
+2026-12-11,GPU,RTX 5070,Pny,PNY RTX 5070 OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/pny-rtx-5070-oc-graphics-card-vcg507012tfxpb1-o,111231
+2026-12-11,GPU,RTX 5070,Pny,PNY RTX 5070 Slim OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/pny-rtx-5070-slim-oc-graphics-card-vcg507012dfsxpb1-o,111231
+2026-12-11,GPU,RX 9070 XT,Asrock,Asrock RX 9070 XT Steel Legend Dark 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asrock-steel-legend-graphics-card-rx9070xt-sld-16g,112435
+2026-12-11,GPU,RTX 5070,Gigabyte,Gigabyte RTX 5070 Eagle OC SFF 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-rtx-5070-eagle-graphics-card-gv-n5070eagle-oc-12gd,112435
+2026-12-11,GPU,RX 9070 XT,Asrock,ASRock RX 9070 XT Steel Legend 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asrock-steel-legend-graphics-card-rx9070xt-sl-16g,113638
+2026-12-11,GPU,RTX 5060 Ti 16GB,Asus,ASUS Prime RTX 5060 Ti OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g,113638
+2026-12-11,GPU,RTX 5060 Ti 16GB,Gigabyte,Gigabyte RTX 5060 Ti Eagle Max OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-graphics-card-rtx-5060-ti-gv-n506teaglemax-oc-16gd,113638
+2026-12-11,GPU,RTX 5070,Asus,ASUS Prime RTX 5070 OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rtx5070-o12g,114842
+2026-12-11,GPU,RTX 5070,Msi,MSI RTX 5070 Inspire 3X OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5070-inspire-3x-oc-graphics-card-g5070-12i3c,114842
+2026-12-11,GPU,RTX 5060 Ti 16GB,Zotac,ZOTAC RTX 5060 Ti Twin Edge OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5060-ti-twin-edge-oc-graphics-card-zt-b50620h-10m,114842
+2026-12-11,GPU,RTX 5070,Zotac,Zotac RTX 5070 Twin Edge OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5070-twin-edge-oc-graphics-card-zt-b50700h-10p,116046
+2026-12-11,GPU,RTX 5060 Ti 16GB,Zotac,Zotac RTX 5060 Ti Twin Edge OC White 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5060-ti-twin-edge-oc-graphics-card-zt-b50620q-10m,117249
+2026-12-11,GPU,RTX 5070,Zotac,Zotac Gaming RTX 5070 Solid OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5070-solid-oc-graphics-card-zt-b50700j-10p,119656
+2026-12-11,GPU,RTX 5060 Ti 16GB,Msi,MSI RTX 5060 Ti Gaming Trio OC White 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-ti-gaming-trio-oc-graphics-card-g506t-16gtcw,120860
+2026-12-11,GPU,RTX 5070 Ti,Inno3D,INNO3D RTX 5070 Ti X3 OC White 16GB Graphics Card,https://mdcomputers.in/product/inno3d-rtx5070-ti-x3-oc-white-graphics-card-n507t3-16d7x-376068w,150950
+2026-12-11,GPU,RTX 5070 Ti,Pny,PNY RTX 5070 Ti OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/pny-rtx-5070-ti-oc-graphics-card-vcg5070t16tfxpb1-o,150950
+2026-12-11,GPU,RTX 5070 Ti,Pny,PNY RTX 5070 Ti ARGB OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/pny-rtx-5070-ti-argb-oc-graphics-card-vcg5070t16tfxxpb1-o,156968
+2026-12-11,GPU,RTX 5070 Ti,Gigabyte,Gigabyte RTX 5070 Ti Windforce OC V2 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-windforce-oc-v2-graphics-card-gv-n507twf3ocv2-16gd,162986
+2026-12-11,GPU,RTX 5070 Ti,Msi,MSI RTX 5070 Ti Shadow 3X OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5070-shadow-3x-oc-graphics-card-g507t-16s3c,162986
+2026-12-11,GPU,PNY Quadro RTX PRO 2000 Blackwell 16GB Graphics Card,Pny,PNY Quadro RTX PRO 2000 Blackwell 16GB Graphics Card,https://mdcomputers.in/product/pny-nvidia-blackwell-quadro-gpu-vcnrtxpro2000-sb,162986
+2026-12-11,GPU,RTX 5070 Ti,Gigabyte,Gigabyte RTX 5070 Ti Gaming OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n507tgaming-oc-16gd,165393
+2026-12-11,GPU,RTX 5070 Ti,Gigabyte,Gigabyte RTX 5070 Ti Aero OC White 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-rtx-5070-ti-aero-oc-graphics-card-gv-n507taero-oc-16gd,169004
+2026-12-11,GPU,RTX 5070 Ti,Msi,MSI RTX 5070 Ti Ventus 3X OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5070-ti-ventus-3x-oc-graphics-card-g507t-16v3c,169004
+2026-12-11,GPU,RTX 5070 Ti,Zotac,Zotac RTX 5070 Ti Solid Core OC White Edition 16GB Graphics Card,https://mdcomputers.in/product/zotac-rtx-5070-ti-solid-core-oc-graphics-card-zt-b50710q2-10p,174599
+2026-12-11,GPU,RTX 5070 Ti,Zotac,Zotac RTX 5070 Ti Solid SFF OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5070-ti-solid-sff-oc-graphics-card-zt-b50710j3-10p,181040
+2026-12-11,GPU,Asus Turbo Radeon AI Pro R9700 32GB GDDR6 Graphics Card,Asus,Asus Turbo Radeon AI Pro R9700 32GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-radeon-graphics-card-turbo-ai-pro-r9700-32gb,230388
+2026-12-11,GPU,RTX 5080,Inno3D,INNO3D RTX 5080 X3 16GB GDDR7 SFF Graphics Card,https://mdcomputers.in/product/inno3d-graphics-card-rtx-5080-x3-n50803-16d7-376068n,241220
+2026-12-11,GPU,RTX 5080,Asus,ASUS Prime RTX 5080 EVO OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo,253256
+2026-12-11,GPU,RTX 5080,Gigabyte,Gigabyte RTX 5080 WindForce OC SFF 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-windforce-graphics-card-gv-n5080wf3oc-16gd,271310
+2026-12-11,GPU,RTX 5080,Gigabyte,Gigabyte RTX 5080 Gaming OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n5080gaming-oc-16gd,277328
+2026-12-11,GPU,RTX 5080,Zotac,Zotac RTX 5080 Solid Core OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5080-solid-core-oc-graphics-card-zt-b50800j2-10p,277328
+2026-12-11,GPU,RTX 5080,Zotac,Zotac Gaming RTX 5080 Solid OC White 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5080-solid-oc-white-graphics-card-zt-b50800q-10p,283346
+2026-12-11,GPU,RTX 5080,Asus,Asus ProArt RTX 5080 OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-proart-graphics-card-rtx5080-o16g,289364
+2026-12-11,GPU,RTX 5080,Gigabyte,Gigabyte RTX 5080 Aero OC SFF 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-aero-graphics-card-gv-n5080aero-oc-16gd,289364
+2026-12-11,GPU,RTX 5080,Msi,MSI RTX 5080 Inspire 3X OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-inspire-graphics-card-rtx-5080-3x-oc-16g,295382
+2026-12-11,GPU,RTX 5080,Msi,MSI GeForce RTX 5080 Call Of Duty Modern Warfare 4 Edition OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5080-16g-call-of-duty-modern-warfare-4-oc-gpu,313436
+2026-12-11,GPU,RTX 4090,Msi,MSI RTX 4090 Gaming X Trio 24GB Graphics Card,https://mdcomputers.in/product/msi-gaming-graphics-card-rtx-4090-x-trio-24g,542120
+2026-12-11,GPU,NVIDIA RTX Pro 4500 Blackwell 32GB GDDR7 Workstation Graphics Card,Nvidia,NVIDIA RTX Pro 4500 Blackwell 32GB GDDR7 Workstation Graphics Card,https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000,572210
+2026-12-11,GPU,RTX 5090,Inno3D,Inno3d RTX 5090 X3 OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/inno3d-rtx5090-x3-oc-graphics-card-n50903-32d7x-37593928,752750
+2026-12-11,GPU,RTX 5090,Asus,ASUS ROG Astral RTX 5090 OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-o32g-gaming,764786
+2026-12-11,GPU,RTX 5090,Msi,MSI RTX 5090 Ventus 3X OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-ventus-3x-oc-graphics-card-g5090-32v3c,782840
+2026-12-11,GPU,RTX 5090,Zotac,Zotac Gaming RTX 5090 Solid OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5090-solid-oc-graphics-card-zt-b50900j-10p,782840
+2026-12-11,GPU,RTX 5090,Msi,MSI RTX 5090 Gaming Trio OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5090-gaming-trio-oc-graphics-card-g5090-32gtc,812930
+2026-12-11,GPU,RTX 5090,Msi,MSI RTX 5090 Suprim SOC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5090-suprim-soc-graphics-card-g5090-32sps,837002
+2026-12-11,GPU,RTX 5090,Asus,Asus ROG Astral RTX 5090 OC Edition 20 32GB GDDR7 Graphics Card With Curved AMOLED Display,https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-p32g-edition-20,843020
+2026-12-11,Motherboard,H410 mATX,Msi,MSI H410M-A PRO Motherboard,https://mdcomputers.in/product/msi-h410m-a-pro-motherboard,7399
+2026-12-11,Motherboard,B550 mATX,Msi,MSI PRO B550M-P M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b550m-p-motherboard,8999
+2026-12-11,Motherboard,B850 mATX,Msi,MSI Pro B850M-G M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b850m-g-motherboard,11499
+2026-12-11,Motherboard,B850 mATX,Msi,MSI B850M Gaming WIFI7 DDR5 M-ATX Motherboard,https://mdcomputers.in/product/msi-b850m-gaming-wifi-motherboard,14199
+2026-12-11,Motherboard,B760 mATX,Msi,MSI Pro B760M-A WIFI DDR5 Motherboard,https://mdcomputers.in/product/msi-pro-b760m-a-wifi-ddr5-motherboard,14999
+2026-12-11,Motherboard,Z790 ATX,Msi,MSI Z790 Gaming Plus WIFI Motherboard,https://mdcomputers.in/product/msi-z790-gaming-plus-wifi-motherboard,22999
+2026-12-11,Motherboard,Z890 ATX,Asus,Asus ROG Strix Z890-F Gaming WIFI ATX Motherboard,https://mdcomputers.in/product/asus-rog-strix-z890-f-gaming-wifi-motherboard,47899
+2026-12-11,Motherboard,Z890 ATX,Asus,Asus ROG Maximus Z890 Hero (Wi-Fi) Motherboard,https://mdcomputers.in/product/asus-rog-maximus-z890-hero-wifi-motherboard,72699
+2026-12-11,RAM,DDR5 16GB 5600,Adata,ADATA XPG ARMAX RGB 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-armax-rgb-ddr5-16gb-ax5u5600c4616g-samrbk,24499
+2026-12-11,RAM,DDR5 16GB 6000,Crucial,Crucial Pro 16GB 6000MHz CL48 DDR5 RAM,https://mdcomputers.in/product/crucial-ram-pro-16gb-ddr5-cp16g60c48u5,24999
+2026-12-11,RAM,DDR5 16GB 6000,Corsair,Corsair Vengeance 16GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36,25499
+2026-12-11,RAM,DDR5 16GB 6000,Kingston,Kingston Fury Beast RGB 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-16gb-ddr5-kf560c30bbea-16,32960
+2026-12-11,RAM,DDR5 32GB 5200,G.Skill,G.Skill Ripjaws S5 32GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-32gb-f5-5200j4040a32gx1-rs5k,47499
+2026-12-11,RAM,DDR5 32GB 5200,Corsair,Corsair Vengeance 32GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-cmk32gx5m1b5200c40,48290
+2026-12-11,RAM,DDR5 32GB 5600,G.Skill,G.Skill Ripjaws S5 Matte Black 32GB 5600MHz CL36 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-32gb-ddr5-f5-5600j3636d32gx1-rs5k,51499
+2026-12-11,RAM,DDR5 32GB 6000,Teamgroup,TeamGroup T-Force Delta RGB 32GB 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-ff3d532g6000hc38a01,51999
+2026-12-11,RAM,DDR5 32GB kit 6000,Adata,Adata XPG Lancer Blade White 32GB (16GB x 2) 6000MHz CL34 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3416g-dtlabwh,57799
+2026-12-11,RAM,DDR5 32GB 6000,Adata,Adata XPG Lancer Blade 32GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3032g-slabbk,63699
+2026-12-11,RAM,DDR5 32GB kit 7200,Corsair,Corsair Dominator Titanium RGB 32GB (16GBx2) 7200MHz CL34 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-dominatortitanium-cmp32gx5m2x7200c34,86999
+2026-12-11,RAM,DDR5 64GB kit 6000,Corsair,Corsair Vengeance Grey 64GB (32GBx2) 6000MHz CL40 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-cmk64gx5m2d6000z40,112699
+2026-12-11,RAM,DDR5 64GB kit 6000,Adata,Adata XPG Lancer Blade White 64GB (32GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-64gb-ddr5-ax5u6000c3032g-dtlabwh,125299
+2026-12-11,SSD,2000GB Gen4,Wd,WD Green SN3000 NVMe 2TB Gen4 SSD,https://mdcomputers.in/product/wd-green-sn3000-2tb-nvme-ssd-wds200t5g0e,27499
+2026-12-11,SSD,2000GB Gen4,Adata,Adata Legend 900 Pro 2TB NVMe Gen4 SSD,https://mdcomputers.in/product/adata-legend-900-pro-2tb-nvme-sleg-900p-2tcs,30199
+2026-12-11,SSD,500GB SATA,Wd,WD Green 500GB Sata SSD,https://mdcomputers.in/product/wd-green-500gb-sata-ssd-wds500g5g0a,6950
+2026-12-11,SSD,512GB SATA,Kingston,Kingston KC600 SATA Rev 3.0 512GB SSD,https://mdcomputers.in/product/kingston-kc600-512gb-ssd-skc600-512g,15499
+2026-12-11,SSD,1000GB Gen4,Samsung,Samsung 990 PRO 1TB M.2 NVMe Gen4 SSD,https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw,24860
+2026-12-11,SSD,2000GB Gen4,Samsung,Samsung 990 Pro 2TB M.2 NVMe Gen4 SSD,https://mdcomputers.in/product/samsung-990-pro-2tb-nvme-ssd-mz-v9p2t0bw,48560
+2026-12-11,SSD,4000GB Gen4,Kingston,Kingston FURY Renegade NVMe 4TB Gen4 SSD,https://mdcomputers.in/product/kingston-fury-renegade-4tb-nvme-ssd-sfyrd-4000g,77240
+2026-12-11,CPU Cooler,Air,Thermaltake,Thermaltake Astria 600 ARGB Lighting Snow CPU Air Cooler,https://mdcomputers.in/product/thermaltake-astria-600-snow-cpu-air-cooler-cl-p139-ca12sw-a,4999
+2026-12-11,CPU Cooler,Liquid,Dawg,Dawg L240 AIO ARGB 240mm CPU Liquid Cooler,https://mdcomputers.in/product/dawg-240mm-liquid-cooler-l240aio,8399
+2026-12-11,CPU Cooler,Air,Noctua,Noctua NH-D15S Brown CPU Air Cooler,https://mdcomputers.in/product/noctua-nh-d15s-cpu-air-cooler,8999
+2026-12-11,CPU Cooler,Liquid,Arctic,Arctic Liquid Freezer III 280mm ARGB White CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-wh-280mm-cooler-acfre00151a,9199
+2026-12-11,CPU Cooler,Air,Noctua,Noctua NH-D15 Chromax Black CPU Air Cooler,https://mdcomputers.in/product/noctua-nh-d15-chromax-black-cpu-air-cooler,10499
+2026-12-11,CPU Cooler,Liquid 360mm,Thermaltake,Thermaltake Magfloe 360 Ultra ARGB Sync CPU Liquid Cooler,https://mdcomputers.in/product/thermaltake-360mm-liquid-cooler-cl-w432-pl12sw-a,18099
+2026-12-11,CPU Cooler,Liquid,Thermaltake,Thermaltake MAGCurve 360mm Ultra ARGB CPU Liquid Cooler with LCD Display,https://mdcomputers.in/product/thermaltake-magcurve-ultra-360mm-liquid-cooler-cl-w453-pl12sw-a,27899
+2026-12-11,Power Supply,550W Bronze,Coconut,Coconut SM65 X550 Bronze 550 Watt SMPS,https://mdcomputers.in/product/coconut-sm65-x550-bronze-smps,3150
+2026-12-11,Power Supply,550W Bronze,Coconut,Coconut SM65 X550 Bronze 550 Watt White SMPS,https://mdcomputers.in/product/coconut-sm65-x550-bronze-white-smps,3350
+2026-12-11,Power Supply,750W Bronze,Dawg,Dawg P750B Bronze 750 Watt ATX 3.1 SMPS,https://mdcomputers.in/product/dawg-p750b-bronze-smps,5199
+2026-12-11,Power Supply,750W Bronze,Cooler,Cooler Master MWE Bronze 750 Watt V3 ATX 3.1 Smps,https://mdcomputers.in/product/cooler-master-mwe-750-v3-bronze-smps-mpe-7501-acabw-3bin,6399
+2026-12-11,Power Supply,850W Gold,Msi,Msi MAG A850GN PCIE5 Gold 850 Watt ATX 3.1 SMPS,https://mdcomputers.in/product/msi-mag-a850gn-pcie5-gold-smps,8599
+2026-12-11,Power Supply,750W Gold,Corsair,Corsair RM750e ATX 3.1 Gold Fully Modular White SMPS,https://mdcomputers.in/product/corsair-rm750e-gold-modular-smps-cp-9020292-in,9799
+2026-12-11,Power Supply,1000W Gold,Dawg,Dawg P1000G Gold ATX 3.1 Fully Modular Smps,https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps,11699
+2026-12-11,Power Supply,1200W Gold,Thermaltake,Thermaltake Toughpower GF A3 1200 Watt 80 Plus Gold ATX 3.0 SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd-1200fnfagd-h,16310
+2026-12-11,Power Supply,850W Platinum,Corsair,Corsair SF850 Platinum ATX 3.1 Fully Modular SFX SMPS,https://mdcomputers.in/product/corsair-sf850-platinum-modular-smps-cp-9020256-in,16899
+2026-12-11,Power Supply,1200W Gold,Nzxt,Nzxt C1200 Gold Fully Modular ATX 3.1 SMPS,https://mdcomputers.in/product/nzxt-c1200-gold-modular-smps-pa-2g2bb-uk,17000
+2026-12-11,Power Supply,1550W Titanium,Thermaltake,Thermaltake ToughPower TF1 Titanium 1550 Watt Fully Modular SMPS,https://mdcomputers.in/product/thermaltake-toughpower-tf1-1550w-titanium-modular-smps,32199
+2026-12-11,Case,Mid Tower E-ATX,Ant,Ant Esports MeshX360 ARGB E-ATX Mid Tower Case,https://mdcomputers.in/product/ant-esports-meshx360-mid-tower-cabinet,5099
+2026-12-11,Case,Mid Tower E-ATX,Nzxt,Nzxt H5 Flow RGB 2024 Edition E-ATX White Mid Tower Case,https://mdcomputers.in/product/nzxt-h5-flow-rgb-mid-tower-cabinet-cc-h52fw-r1,8650
+2026-12-11,Case,Mid Tower E-ATX,Antec,Antec P120 Crystal White E-ATX Mid Tower Case,https://mdcomputers.in/product/antec-p120-crystal-white-mid-tower-cabinet,8899
+2026-12-11,Case,Mid Tower E-ATX,Corsair,Corsair 3500X RS-R ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/corsair-3500x-rs-r-argb-white-mid-tower-cabinet-cc-9011323-ww,9099
+2026-12-11,Case,Mini Tower ITX,Thermaltake,Thermaltake The Tower 250 Snow White M-ITX Mini Tower Case,https://mdcomputers.in/product/thermaltake-the-tower-250-white-mini-tower-cabinet,10999
+2026-12-11,Case,Mid Tower E-ATX,Corsair,Corsair Frame 4000X RS ARGB E-ATX Mid Tower Case,https://mdcomputers.in/product/corsair-frame-4000x-rs-mid-tower-cabinet-cc-9011302-ww,12999
+2026-12-11,Case,Mini Tower ITX,Lian,Lian Li A4H2OX5 M-ITX Mini Tower Case,https://mdcomputers.in/product/lian-li-a4-h2o-mini-tower-cabinet-g99-a4h2ox5-in,14899
+2026-12-11,Case,Mid Tower E-ATX,Nzxt,Nzxt H9 Flow RGB Plus 2025 Edition E-ATX Mid Tower Case,https://mdcomputers.in/product/nzxt-h9-flow-mid-tower-cabinet-cm-h92fb-p1,25600
+2026-12-11,Case,SFF ITX,Cooler,"Cooler Master Shark X Mini ITX Case with SMPS, CPU Cooler and Fan",https://mdcomputers.in/product/cooler-master-shark-x-mini-tower-cabinet-abk-ffb4-s38l1-r1,360000
