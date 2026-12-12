@@ -5825,3 +5825,36 @@ date,category,key,brand,name,url,price
 2026-12-11,Case,Mini Tower ITX,Lian,Lian Li A4H2OX5 M-ITX Mini Tower Case,https://mdcomputers.in/product/lian-li-a4-h2o-mini-tower-cabinet-g99-a4h2ox5-in,14899
 2026-12-11,Case,Mid Tower E-ATX,Nzxt,Nzxt H9 Flow RGB Plus 2025 Edition E-ATX Mid Tower Case,https://mdcomputers.in/product/nzxt-h9-flow-mid-tower-cabinet-cm-h92fb-p1,25600
 2026-12-11,Case,SFF ITX,Cooler,"Cooler Master Shark X Mini ITX Case with SMPS, CPU Cooler and Fan",https://mdcomputers.in/product/cooler-master-shark-x-mini-tower-cabinet-abk-ffb4-s38l1-r1,360000
+2026-12-12,CPU,Ryzen 5 7600X,Amd,AMD Ryzen 5 7600X Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-5-7600x-100-100000593wof-desktop-processor,16900
+2026-12-12,CPU,Ryzen 9 9950X,Amd,AMD Ryzen 9 9950X Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-9-9950x-100-100001277wof-desktop-processor,58900
+2026-12-12,GPU,RTX 4060,Gigabyte,Gigabyte RTX 4060 Gaming OC 8GB Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n4060gaming-oc-8gd,53000
+2026-12-12,GPU,RTX 5070,Msi,MSI RTX 5070 Inspire 3X OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5070-inspire-3x-oc-graphics-card-g5070-12i3c,112842
+2026-12-12,GPU,RTX 5070,Msi,MSI RTX 5070 Gaming Trio OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-gaming-trio-oc-graphics-card-g5070-12gtc,130989
+2026-12-12,GPU,RTX 5080,Msi,MSI RTX 5080 Inspire 3X OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-inspire-graphics-card-rtx-5080-3x-oc-16g,265190
+2026-12-12,GPU,RTX 5080,Gigabyte,Gigabyte RTX 5080 Aero OC SFF 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-aero-graphics-card-gv-n5080aero-oc-16gd,269792
+2026-12-12,GPU,RTX 4090,Msi,MSI RTX 4090 Gaming X Trio 24GB Graphics Card,https://mdcomputers.in/product/msi-gaming-graphics-card-rtx-4090-x-trio-24g,458368
+2026-12-12,GPU,RTX 5090,Msi,MSI RTX 5090 Gaming Trio OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5090-gaming-trio-oc-graphics-card-g5090-32gtc,784137
+2026-12-12,Motherboard,H410 mATX,Msi,MSI H410M-A PRO Motherboard,https://mdcomputers.in/product/msi-h410m-a-pro-motherboard,7550
+2026-12-12,Motherboard,B850 mATX,Msi,MSI B850M Gaming WIFI7 DDR5 M-ATX Motherboard,https://mdcomputers.in/product/msi-b850m-gaming-wifi-motherboard,14550
+2026-12-12,CPU Cooler,Air,Cooler,Cooler Master Hyper 212 3DHP ARGB 120mm CPU Air Cooler,https://mdcomputers.in/product/cooler-master-hyper-212-3dhp-cpu-air-cooler-may-t2hp-217pa-r1,2790
+2026-12-12,CPU Cooler,Air,Cooler,Cooler Master V4 Alpha 3DHP 120mm CPU Air Cooler,https://mdcomputers.in/product/cooler-master-v4-alpha-3dhp-cpu-air-cooler-maz-t2hp-217pk-r1,3819
+2026-12-12,CPU Cooler,Liquid 240mm,Cooler,Cooler Master MasterLiquid Core NEX 240 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-masterliquid-core-nex-240mm-cpu-cooler,5853
+2026-12-12,CPU Cooler,Liquid,Cooler,Cooler Master MasterLiquid 360mm Core II ARGB CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-360mm-liquid-cooler-mlw-d36m-a18pa-r1,7370
+2026-12-12,CPU Cooler,Air,Cooler,Cooler Master V8 ACE 3DHP 120mm Air Cooler for AMD CPU,https://mdcomputers.in/product/cooler-master-v8-ace-3dhp-amd-cpu-air-cooler-mam-t6ha-225pk-rb,9749
+2026-12-12,CPU Cooler,Air,Cooler,Cooler Master V8 ACE 3DHP 120mm Air Cooler for Intel CPU,https://mdcomputers.in/product/cooler-master-v8-ace-3dhp-intel-cpu-air-cooler-mam-t6hp-225pk-rb,9850
+2026-12-12,CPU Cooler,Liquid,Cooler,Cooler Master MasterLiquid Core 360mm ARGB CPU Liquid Cooler with 4-inch LCD Display,https://mdcomputers.in/product/cooler-master-masterliquid-core-4-inch-lcd-360mm-cpu-cooler,11900
+2026-12-12,CPU Cooler,Liquid,Cooler,Cooler Master MasterLiquid Atmos II VRM Fan 360mm ARGB CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-masterliquid-atmos-ii-vrm-360mm-liquid-cooler,12121
+2026-12-12,CPU Cooler,Liquid,Cooler,Cooler Master MasterLiquid PL360 TR5-SP6 CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-masterliquid-360mm-liquid-cooler-mlo-r36m-a24pk-ra,14150
+2026-12-12,CPU Cooler,Liquid,Cooler,Cooler Master MasterLiquid Atmos II LCD 360mm ARGB CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-atmos-360mm-liquid-cooler-mlx-d36m-a25sz-l1,14649
+2026-12-12,CPU Cooler,Liquid,Cooler,Cooler Master MasterLiquid Atmos II Pixel LED 360mm ARGB White CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-masterliquid-atmos-ii-pixel-led-white-360mm-cooler,15849
+2026-12-12,Power Supply,750W Bronze,Cooler,Cooler Master MWE Bronze 750 Watt V3 ATX 3.1 Smps,https://mdcomputers.in/product/cooler-master-mwe-750-v3-bronze-smps-mpe-7501-acabw-3bin,6900
+2026-12-12,Power Supply,850W Platinum,Lian,Lian Li SX Platinum 850 Watt ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/lian-li-sx-platinum-850w-atx-3-1-platinum-smps,11400
+2026-12-12,Power Supply,850W Platinum,Lian,Lian Li SX Platinum 850 Watt ATX 3.1 Fully Modular White SMPS,https://mdcomputers.in/product/lian-li-sx-platinum-850w-atx-3-1-platinum-white-smps,12000
+2026-12-12,Power Supply,1000W Platinum,Lian,Lian Li SX Platinum 1000 Watt ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/lian-li-sx-platinum-1000w-atx-3-1-smps,15100
+2026-12-12,Power Supply,1000W Platinum,Super,Super Flower Leadex VII 1000W Platinum Pro ATX 3.1 Modular SMPS,https://mdcomputers.in/product/super-flower-leadex-vii-1000w-platinum-smps-sf-1000f14xp-atx-3-1,17000
+2026-12-12,Power Supply,1200W Platinum,Super,Super Flower Leadex VII Platinum Pro 1200W ATX 3.1 Modular SMPS,https://mdcomputers.in/product/super-flower-leadex-vii-platinum-pro-smps-sf-1200f14xp-atx-3-1,17800
+2026-12-12,Power Supply,2000W Platinum,Super,SUPER FLOWER Leadex Platinum 2000W Fully Modular SMPS,https://mdcomputers.in/product/super-flower-leadex-platinum-modular-smps-sf-2000f14hp,38300
+2026-12-12,Power Supply,?W Titanium,Super,Super Flower Leadex 2800W Titanium ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/super-flower-leadex-titanium-2800w-modular-smps-sf-2800f14hp,63000
+2026-12-12,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 481 Wood White ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-elite-481-wood-mini-tower-cabinet-e481-whnn-s00,5400
+2026-12-12,Case,Full Tower M-ATX,Thermaltake,Thermaltake CAPO X Dual System M-ATX Super Tower Case,https://mdcomputers.in/product/thermaltake-capo-x-dual-system-super-tower-cabinet,17100
+2026-12-12,Case,Full Tower M-ATX,Thermaltake,Thermaltake CAPO X Snow Dual System M-ATX Super Tower Case,https://mdcomputers.in/product/thermaltake-capo-x-snow-dual-system-super-tower-cabinet,17400
