@@ -6163,3 +6163,98 @@ date,category,key,brand,name,url,price
 2026-12-14,Case,Mini Tower ITX,Lian,Lian Li A4H2OX5 M-ITX Mini Tower Case,https://mdcomputers.in/product/lian-li-a4-h2o-mini-tower-cabinet-g99-a4h2ox5-in,15500
 2026-12-14,Case,Mid Tower E-ATX,Corsair,Corsair Warthog RS E-ATX Mid Tower Case,https://mdcomputers.in/product/corsair-warthog-rs-mid-tower-cabinet-cc-9011351-ww,18600
 2026-12-14,Case,Full Tower,Corsair,Corsair 9000D RGB Airflow Super Tower Case,https://mdcomputers.in/product/corsair-9000d-airflow-super-full-tower-cabinet-cc-9011273-ww,47600
+2026-12-15,CPU,Core i5-14400,Intel,Intel Core i5-14400 Processor,https://mdcomputers.in/product/intel-i5-14400-bx8071514400-desktop-processor,18100
+2026-12-15,CPU,Core i7-14700F,Intel,Intel Core i7-14700F Processor,https://mdcomputers.in/product/intel-i7-14700f-bx8071514700f-desktop-processor,31499
+2026-12-15,GPU,RTX 5050,Zotac,Zotac RTX 5050 Twin Edge OC 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5050-twin-edge-oc-graphics-card-zt-b50500h-10m,43999
+2026-12-15,GPU,RTX 5050,Gigabyte,Gigabyte RTX 5050 Windforce OC V2 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/gigabyte-windforce-oc-v2-graphics-card-gv-n5050wf2ocv2-8gd,46237
+2026-12-15,GPU,RX 9060 XT 16GB,Sapphire,Sapphire Pulse RX 9060 XT OC 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/sapphire-pulse-graphics-card-rx-9060-xt-11350-03-20g,70299
+2026-12-15,RAM,DDR4 16GB 3200,Klevv,Klevv Bolt X 16GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/klevv-ram-bolt-x-16gb-ddr4-kd4agu880-32a160t,11499
+2026-12-15,RAM,DDR4 8GB 3200,G.Skill,G.Skill Aegis 8GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/g-skill-ram-aegis-8gb-ddr4-3200mhz-f4-3200c16s-8gis,5899
+2026-12-15,RAM,DDR4 8GB 3200,Adata,Adata XPG Gammix D35 8GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/adata-ram-xpg-gammix-d35-8gb-ddr4-ax4u32008g16a-sbkd35,6299
+2026-12-15,RAM,DDR4 16GB 3200,G.Skill,G.Skill Aegis 16GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/gskill-ram-aegis-16gb-f4-3200c16s-16gis,11399
+2026-12-15,RAM,DDR4 16GB kit 3200,Klevv,Klevv Bolt X 16GB (8GBx2) 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/klevv-ram-bolt-x-16gb-ddr4-kd48gu880-32a160u,12150
+2026-12-15,RAM,DDR4 16GB 3200,G.Skill,G.Skill Ripjaws V 16GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-v-16gb-ddr4-3200mhz-f4-3200c16s-16gvk,12199
+2026-12-15,RAM,DDR4 16GB 3200,Corsair,Corsair Vengeance LPX 16GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-lpx-cmk16gx4m1e3200c16,12250
+2026-12-15,RAM,DDR4 16GB 3200,Lexar,Lexar 16GB 3200MHz CL22 DDR4 RAM,https://mdcomputers.in/product/lexar-ram-16gb-ddr4-ld4au016g-b3200gsst,12390
+2026-12-15,RAM,DDR5 16GB 5600,Adata,Adata 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ran-16gb-ddr5-5600mhz-ad5u560016g-s,23299
+2026-12-15,RAM,DDR5 16GB 5600,Adata,Adata XPG Lancer Blade White 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u5600c4616g-slabwh,24199
+2026-12-15,RAM,DDR5 16GB 5200,Kingston,Kingston Fury Beast 16GB 5200MHz CL36 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-16gb-5200mhz-ddr5-kf552c36bbe-16,24599
+2026-12-15,RAM,DDR5 16GB 5600,Klevv,Klevv FIT V 16GB 5600MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k,24825
+2026-12-15,RAM,DDR5 16GB 6000,Klevv,Klevv FIT V 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-fit-v-16gb-6000-ddr5-kd5agu880-60a300k,26630
+2026-12-15,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade RGB 16GB 6000MHz CL48 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ax5u6000c4816g-slabrbk,26799
+2026-12-15,RAM,DDR5 16GB 6000,Klevv,Klevv FIT V White 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-fit-v-16gb-ddr5-kd5agu880-60a300q,27230
+2026-12-15,RAM,DDR5 16GB 5600,Lexar,Lexar 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/lexar-ram-16gb-ld5u16g56c46st-bgs,27340
+2026-12-15,RAM,DDR5 16GB 6000,G.Skill,G.Skill Ripjaws S5 Matte Black 16GB 6000MHz CL36-36 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-16gb-ddr5-f5-6000j3636f16gx1-rs5k,27499
+2026-12-15,RAM,DDR5 16GB 5600,Adata,ADATA XPG ARMAX 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-armax-ddr5-16gb-ax5u5600c4616g-sambk,27599
+2026-12-15,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade RGB 16GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u6000c3616g-slabrbk,27899
+2026-12-15,RAM,DDR5 16GB 6000,Corsair,Corsair Vengeance 16GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36,27999
+2026-12-15,RAM,DDR5 16GB 6000,G.Skill,G.Skill Trident Z5 RGB 16GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/g-skill-trident-z5-rgb-16gb-ddr5-f5-6000j3636f16gx1-tz5rk,28160
+2026-12-15,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade 16GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u6000c3616g-slabbk,28399
+2026-12-15,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade White 16GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u6000c3616g-slabwh,28399
+2026-12-15,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade RGB White 16GB 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u6000c3616g-slabrwh,28999
+2026-12-15,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u6000c3016g-slabbk,30699
+2026-12-15,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade White 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u6000c3016g-slabwh,30699
+2026-12-15,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade RGB 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u6000c3016g-slabrbk,31799
+2026-12-15,RAM,DDR5 16GB 6000,Adata,Adata XPG Lancer Blade RGB White 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u6000c3016g-slabrwh,31799
+2026-12-15,RAM,DDR5 16GB 6000,Kingston,Kingston Fury Beast RGB 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-16gb-ddr5-kf560c30bbea-16,31999
+2026-12-15,RAM,DDR5 16GB 6000,G.Skill,G.Skill Trident Z5 Neo RGB 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/gskill-trident-z5-neo-rgb-16gb-ddr5-f5-6000j3038f16gh1-tz5nr,32199
+2026-12-15,RAM,DDR5 32GB 5600,Teamgroup,TeamGroup T-Force Delta RGB 32GB 5600MHz CL36 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-ff4d532g5600hc36b01,46999
+2026-12-15,RAM,DDR5 32GB 5200,G.Skill,G.Skill Ripjaws S5 32GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-32gb-f5-5200j4040a32gx1-rs5k,47299
+2026-12-15,RAM,DDR5 32GB 5600,Adata,Adata XPG Lancer Blade White 32GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u5600c4632g-slabwh,48999
+2026-12-15,RAM,DDR5 32GB 5200,Corsair,Corsair Vengeance RGB 32GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-32gb-ddr5-cmh32gx5m1b5200z40,49999
+2026-12-15,RAM,DDR5 32GB 5600,G.Skill,G.Skill Ripjaws S5 Matte Black 32GB 5600MHz CL36 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-32gb-ddr5-f5-5600j3636d32gx1-rs5k,50999
+2026-12-15,RAM,DDR5 32GB 5600,Adata,Adata XPG Lancer Blade 32GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u5600c4632g-slabbk,51999
+2026-12-15,RAM,DDR5 32GB kit 6000,Acer,Acer Predator Pallas II 32GB (16GBx2) 6000MHz CL32 DDR5 RAM,https://mdcomputers.in/product/acer-predator-ram-pallas-ii-32gb-bl-9bwwr-432,52599
+2026-12-15,RAM,DDR5 32GB 6000,G.Skill,G.Skill Flare X5 32GB 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/gskill-ram-flare-x5-32gb-ddr5-f5-6000j3848d32gx1-fx5,53799
+2026-12-15,RAM,DDR5 32GB kit 6000,Teamgroup,TEAMGROUP T-Create Expert DDR5 White 32GB (16GB x 2) 6000MHz CL38 RAM,https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc38gdc01,54999
+2026-12-15,RAM,DDR5 32GB kit 6000,Klevv,Klevv Urbane V RGB 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v,56120
+2026-12-15,RAM,DDR5 32GB kit 6000,Klevv,Klevv Urbane V RGB White 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-urbane-v-32gb-ddr5-kd5agua80-60a300m,56120
+2026-12-15,RAM,DDR5 32GB kit 6000,Klevv,Klevv FIT V 32GB (16GBx2) 6000MHz CL28 DDR5 RAM,https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l,57320
+2026-12-15,RAM,DDR5 32GB kit 6000,Adata,Adata XPG Lancer Blade RGB 32GB (16GBx2) 6000MHz CL48 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ax5u6000c4816g-dtlabrbk,57499
+2026-12-15,RAM,DDR5 32GB kit 6000,Adata,Adata XPG Lancer Blade RGB White 32GB (16GBx2) 6000MHz CL48 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c4816g-dtlabrwh,57499
+2026-12-15,RAM,DDR5 32GB kit 6000,Klevv,Klevv Cras V RGB 32GB (16GBx2) 6000MHz CL28 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-cras-v-32gb-ddr5-kd5agua80-60b280g,58525
+2026-12-15,RAM,DDR5 32GB kit 6000,Klevv,Klevv Cras V RGB White 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-cras-v-32gb-ddr5-kd5agua80-60a300j,58525
+2026-12-15,RAM,DDR5 32GB kit 6000,Teamgroup,TeamGroup T-Force Delta RGB White 32GB (16GBx2) 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-ff4d532g6000hc38adc01,58699
+2026-12-15,RAM,DDR5 32GB kit 6400,Klevv,Klevv Cras V RGB White 32GB (16GBx2) 6400MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-cras-v-32gb-ddr5-kd5agua80-64b300j,59125
+2026-12-15,RAM,DDR5 32GB kit 6000,Adata,Adata XPG Lancer Blade RGB 32GB (16GBx2) 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3616g-dtlabrbk,59999
+2026-12-15,RAM,DDR5 32GB kit 6000,Adata,Adata XPG Lancer Blade RGB 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3016g-dtlabrbk,64999
+2026-12-15,RAM,DDR5 32GB 6000,Adata,Adata XPG Lancer White 32GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3032g-slabwh,66860
+2026-12-15,RAM,DDR5 64GB kit 6000,Klevv,Klevv CRAS V RGB 64GB (32GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-cras-v-rgb-64gb-ddr5-kd5bgua80-60a300g,122920
+2026-12-15,RAM,DDR5 64GB kit 6000,Klevv,Klevv Cras V RGB White 64GB (32GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-cras-v-64gb-ddr5-kd5bgua80-60a300j,125320
+2026-12-15,SSD,1000GB Gen4,Kingston,Kingston NV3 1TB NVMe Gen4 SSD,https://mdcomputers.in/product/kingston-nv3-1tb-ssd-snv3s-1000g,15380
+2026-12-15,SSD,2000GB Gen4,Wd,WD Black SN7100 NVMe 2TB Gen4 SSD,https://mdcomputers.in/product/wd-black-sn7100-2tb-nvme-ssd-wds200t4x0e,32699
+2026-12-15,SSD,256GB SATA,Patriot,"Patriot P220 Internal SSD, 256GB",https://mdcomputers.in/product/patriot-p220-256gb-ssd-p220s256g25,2899
+2026-12-15,SSD,1000GB SATA,Evm,EVM 1TB SATA SSD,https://mdcomputers.in/product/evm-1tb-sata-ssd-evm25,9599
+2026-12-15,SSD,500GB Gen4,Kingston,Kingston NV3 500GB NVMe Gen4 SSD,https://mdcomputers.in/product/kingston-nv3-500gb-ssd-snv3s-500g,10160
+2026-12-15,SSD,960GB SATA,Kingston,Kingston A400 960GB SSD,https://mdcomputers.in/product/kingston-a400-960gb-ssd-sa400s37-960g,13699
+2026-12-15,SSD,1000GB Gen4,Kingston,Kingston NV3 1TB NVMe M.2 2230 Gen4 SSD,https://mdcomputers.in/product/kingston-nv3-1tb-ssd-snv3sm3-1t0,22880
+2026-12-15,CPU Cooler,Air,Noctua,Noctua NH-L9a-AM5 92mm CPU Air Cooler for AMD AM5 (Brown),https://mdcomputers.in/product/noctua-nh-l9a-am5-cpu-air-cooler,5100
+2026-12-15,CPU Cooler,Air,Noctua,Noctua NH-U9S Chromax Black CPU Air Cooler,https://mdcomputers.in/product/noctua-nh-u9s-chromax-black-cpu-air-cooler,7350
+2026-12-15,CPU Cooler,Liquid,Thermaltake,Thermaltake LB360-S ARGB 360mm CPU Liquid Cooler With LCD Display,https://mdcomputers.in/product/thermaltake-lb360-s-liquid-cooler-cl-w499-pl12sw-a,7599
+2026-12-15,CPU Cooler,Air,Noctua,Noctua NH-D12L 120mm CPU Air Cooler,https://mdcomputers.in/product/noctua-nh-d12l-cpu-air-cooler,9480
+2026-12-15,CPU Cooler,Liquid,Lian,Lian Li GA II Lite RGB 360mm CPU Liquid Cooler,https://mdcomputers.in/product/lian-li-ga-ii-lite-360mm-liquid-cooler-g89-ga2l36rb-in,9549
+2026-12-15,CPU Cooler,Air,Noctua,Noctua NH-D15 Chromax Black CPU Air Cooler,https://mdcomputers.in/product/noctua-nh-d15-chromax-black-cpu-air-cooler,10999
+2026-12-15,CPU Cooler,Air,Noctua,Noctua NH-D9 TR5-SP6 4U 92mm Brown CPU Air Cooler,https://mdcomputers.in/product/noctua-nh-d9-tr5-sp6-4u-cpu-air-cooler,11150
+2026-12-15,CPU Cooler,Air,Noctua,Noctua NH-U14S TR5-SP6 CPU Air Cooler,https://mdcomputers.in/product/noctua-nh-u14s-tr5-sp6-cpu-air-cooler,12849
+2026-12-15,CPU Cooler,Liquid 360mm,Lian,Lian Li Hydroshift II LCD-S 360 CL RGB CPU Liquid Cooler,https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360cl-liquid-cooler-ghs2lcds36cb,16700
+2026-12-15,CPU Cooler,Liquid 360mm,Lian,Lian Li Hydroshift II LCD-S 360 CL RGB White CPU Liquid Cooler,https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360cl-liquid-cooler-ghs2lcds36cw,16850
+2026-12-15,CPU Cooler,Liquid,Lian,Lian Li Hydroshift II LCD-C 360TL Flex CPU Liquid Cooler,https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-flex-cpu-cooler-ghs2lcd36tfb,20210
+2026-12-15,CPU Cooler,Liquid 360mm,Lian,Lian Li Hydroshift II LCD-S 360 TL Flex CPU Liquid Cooler,https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-flex-cpu-cooler-ghs2lcds36tfb,20630
+2026-12-15,CPU Cooler,Liquid,Lian,Lian Li Hydroshift II LCD-S 360TL Flex White CPU Liquid Cooler,https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-flex-cpu-cooler-ghs2lcds36tfw,20630
+2026-12-15,CPU Cooler,Liquid,Lian,Lian Li Hydroshift II OLED Curved 360TL ARGB White CPU Liquid Cooler,https://mdcomputers.in/product/lian-li-hydroshift-ii-oled-curved-360tl-white-liquid-cooler,33950
+2026-12-15,Power Supply,550W Bronze,Ant,ANT Esports RX550 80 Plus Bronze SMPS,https://mdcomputers.in/product/ant-esports-rx550-bronze-smps,2959
+2026-12-15,Power Supply,550W Unrated,Ant,Ant Esports RX550 White SMPS,https://mdcomputers.in/product/ant-esports-rx550-white-bronze-smps,3129
+2026-12-15,Power Supply,750W Unrated,Ant,Ant Esports FG750 V2 750 Watt Fully Modular SMPS,https://mdcomputers.in/product/ant-esports-fg750-v2-gold-modular-smps,6100
+2026-12-15,Power Supply,850W Gold,Fsp,FSP VITA GM Gold 850 Watt ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/fsp-vita-gm-850w-gold-modular-smps,9499
+2026-12-15,Power Supply,750W Bronze,Asus,Asus TUF Gaming Bronze 750 Watt SMPS,https://mdcomputers.in/product/asus-tuf-gaming-750b-bronze-smps,10099
+2026-12-15,Power Supply,850W Gold,Corsair,Corsair RM850e ATX 3.1 Gold Fully Modular White SMPS,https://mdcomputers.in/product/corsair-rm850e-cybenetics-gold-modular-smps-cp-9020293-in,11850
+2026-12-15,Power Supply,1000W Platinum,Super,Super Flower Leadex VII 1000W Platinum Pro ATX 3.1 Modular SMPS,https://mdcomputers.in/product/super-flower-leadex-vii-1000w-platinum-smps-sf-1000f14xp-atx-3-1,16599
+2026-12-15,Power Supply,1650W Gold,Thermaltake,Thermaltake Toughpower GF3 1650W TT Premium Edition ATX 3.0 SMPS - 1650 Watt 80 Plus Gold SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd1650fnfagd-4,28199
+2026-12-15,Power Supply,2000W Platinum,Super,SUPER FLOWER Leadex Platinum 2000W Fully Modular SMPS,https://mdcomputers.in/product/super-flower-leadex-platinum-modular-smps-sf-2000f14hp,37499
+2026-12-15,Case,Mini Tower M-ATX,Zotac,Zotac Gaming Alloy M-ATX Mini Tower Case,https://mdcomputers.in/product/zotac-gaming-alloy-mini-tower-cabinet-zc-mab3f-01,4999
+2026-12-15,Case,Mid Tower ATX,Msi,Msi MAG Pano 130R PZ ARGB ATX Mid Tower Case,https://mdcomputers.in/product/msi-mag-pano-130r-pz-mid-tower-cabinet,7199
+2026-12-15,Case,Mid Tower ATX,Ant,Ant Esports Crystal ARC ARGB ATX Mid Tower Case,https://mdcomputers.in/product/ant-esports-crystal-arc-mid-tower-cabinet,7799
+2026-12-15,Case,Mid Tower E-ATX,Corsair,Corsair 3500X RS-R ARGB E-ATX Mid Tower Case,https://mdcomputers.in/product/corsair-3500x-rs-r-argb-mid-tower-cabinet-cc-9011322-ww,8700
+2026-12-15,Case,Mid Tower E-ATX,Thermaltake,Thermaltake View 300 MX Snow ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-300-mx-mid-tower-cabinet-ca-1p6-00m6wn-00,11520
+2026-12-15,Case,Mid Tower E-ATX,Cooler,Cooler Master MasterFrame 600 Mesh ARGB Silver E-ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-600-mesh-silver-mid-tower-cabinet,17299
+2026-12-15,Case,Mid Tower E-ATX,Corsair,Corsair Frame 4000D LCD RS ARGB Premium E-ATX Mid Tower Case,https://mdcomputers.in/product/corsair-frame-4000d-lcd-rs-mid-tower-cabinet-cc-9011326-ww,32099
