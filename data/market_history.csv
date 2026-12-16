@@ -6258,3 +6258,66 @@ date,category,key,brand,name,url,price
 2026-12-15,Case,Mid Tower E-ATX,Thermaltake,Thermaltake View 300 MX Snow ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-300-mx-mid-tower-cabinet-ca-1p6-00m6wn-00,11520
 2026-12-15,Case,Mid Tower E-ATX,Cooler,Cooler Master MasterFrame 600 Mesh ARGB Silver E-ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-600-mesh-silver-mid-tower-cabinet,17299
 2026-12-15,Case,Mid Tower E-ATX,Corsair,Corsair Frame 4000D LCD RS ARGB Premium E-ATX Mid Tower Case,https://mdcomputers.in/product/corsair-frame-4000d-lcd-rs-mid-tower-cabinet-cc-9011326-ww,32099
+2026-12-16,GPU,RX 6500 XT,Powercolor,PowerColor Fighter RX 6500 XT V3 4GB GDDR6 Graphics Card,https://mdcomputers.in/product/powercolor-fighter-graphics-card-axrx-6500xt-4gbd6-dhv3,21355
+2026-12-16,GPU,RX 9050,Powercolor,PowerColor Reaper RX 9050 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/power-color-reaper-graphics-card-rx9050-8g-a,40190
+2026-12-16,GPU,RX 7600,Powercolor,PowerColor Fighter RX 7600 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/powercolor-fighter-graphics-card-rx7600-8g-f-v2,46627
+2026-12-16,GPU,RX 9060 XT 8GB,Powercolor,PowerColor Reaper RX 9060 XT 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/powercolor-reaper-graphics-card-rx9060xt-8g-a,54299
+2026-12-16,GPU,RX 9070 GRE,Powercolor,PowerColor Reaper RX 9070 GRE 12GB GDDR6 Graphics Card,https://mdcomputers.in/product/powercolor-reaper-graphics-card-rx9070gre-12g-a,80119
+2026-12-16,GPU,RX 9070 XT,Asrock,ASRock RX 9070 XT Steel Legend 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/asrock-steel-legend-graphics-card-rx9070xt-sl-16g,112000
+2026-12-16,GPU,RX 9070 XT,Powercolor,PowerColor Reaper RX 9070 XT 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/powercolor-reaper-graphics-card-rx9070xt-16g-a,119759
+2026-12-16,GPU,PowerColor AI PRO R9700 32GB GDDR6 Graphics Card,Powercolor,PowerColor AI PRO R9700 32GB GDDR6 Graphics Card,https://mdcomputers.in/product/powercolor-graphics-card-ai-pro-r9700-32g-b,239900
+2026-12-16,GPU,RTX 5080,Gigabyte,Gigabyte RTX 5080 Aero OC SFF 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-aero-graphics-card-gv-n5080aero-oc-16gd,278000
+2026-12-16,Motherboard,H610 mATX,Msi,MSI PRO H610M-S M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-h610m-s-motherboard,5949
+2026-12-16,Motherboard,B760 mATX,Asus,Asus Prime B760M-A-CSM DDR5 M-ATX Motherboard,https://mdcomputers.in/product/asus-prime-b760m-a-csm-motherboard,14199
+2026-12-16,Motherboard,ATX,Asus,Asus Pro WS TRX50-SAGE WIFI CEB Motherboard,https://mdcomputers.in/product/asus-pro-ws-trx50-sage-wifi-workstation-motherboard,95000
+2026-12-16,RAM,DDR4 16GB 3200,Klevv,Klevv Bolt X 16GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/klevv-ram-bolt-x-16gb-ddr4-kd4agu880-32a160t,11163
+2026-12-16,RAM,DDR4 8GB 3200,Teamgroup,TeamGroup T-Force Elite 8GB 3200MHz CL22 DDR4 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-elite-8gb-3200mhz-ted48g3200c22bk,5645
+2026-12-16,RAM,DDR4 8GB 3200,Teamgroup,TeamGroup T-Force Vulcan Z 8GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-z-ddr4-8gb-tlzgd48g3200hc16f01,6399
+2026-12-16,RAM,DDR4 8GB 3200,Teamgroup,TeamGroup T-Force Delta RGB White 8GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-tf4d48g3200hc16f01,6880
+2026-12-16,RAM,DDR4 16GB kit 3200,Klevv,Klevv Bolt X 16GB (8GBx2) 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/klevv-ram-bolt-x-16gb-ddr4-kd48gu880-32a160u,12299
+2026-12-16,RAM,DDR4 16GB 3200,Teamgroup,TeamGroup T-Force Delta RGB 16GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-tf3d416g3200hc16f01,13780
+2026-12-16,RAM,DDR5 16GB 4800,Adata,Adata 16GB 4800MHz CL40 DDR5 RAM,https://mdcomputers.in/product/adata-ram-16gb-ddr5-4800mhz-ad5u480016g-s,21080
+2026-12-16,RAM,DDR5 16GB 5600,Klevv,Klevv FIT V 16GB 5600MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k,26999
+2026-12-16,RAM,DDR5 16GB 6000,Teamgroup,TeamGroup T-Force Vulcan 16GB 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01,27880
+2026-12-16,RAM,DDR5 16GB 6000,Teamgroup,TeamGroup T-Force Vulcan Red 16GB 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flrd516g6000hc38a01,27880
+2026-12-16,RAM,DDR5 16GB 6000,Klevv,Klevv FIT V 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-fit-v-16gb-6000-ddr5-kd5agu880-60a300k,28999
+2026-12-16,RAM,DDR5 16GB 6000,Klevv,Klevv FIT V White 16GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-fit-v-16gb-ddr5-kd5agu880-60a300q,29599
+2026-12-16,RAM,DDR5 32GB kit 6000,Patriot,Patriot Viper Elite 5 Ultra 32GB (16GBx2) 6000MHz CL36 DDR5 RAM,https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k,170000
+2026-12-16,RAM,DDR5 32GB kit 6000,Teamgroup,TEAMGROUP T-Create Expert DDR5 White 32GB (16GB x 2) 6000MHz CL38 RAM,https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc38gdc01,53260
+2026-12-16,RAM,DDR5 32GB kit 6400,Teamgroup,TeamGroup T-Create Classic DDR5 32GB (16GB x 2) 6400MHz CL52 RAM,https://mdcomputers.in/product/teamgroup-t-create-classic-ram-32gb-ctccd532g6400hc52dc01,54580
+2026-12-16,RAM,DDR5 32GB kit 6000,Teamgroup,TeamGroup T-Force Delta RGB White 32GB (16GBx2) 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-ff4d532g6000hc38adc01,58299
+2026-12-16,RAM,DDR5 32GB kit 6000,Klevv,Klevv Urbane V RGB 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v,58699
+2026-12-16,RAM,DDR5 32GB kit 6000,Klevv,Klevv Urbane V RGB White 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-urbane-v-32gb-ddr5-kd5agua80-60a300m,58699
+2026-12-16,RAM,DDR5 32GB kit 6000,Klevv,Klevv FIT V 32GB (16GBx2) 6000MHz CL28 DDR5 RAM,https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l,59750
+2026-12-16,RAM,DDR5 32GB kit 6000,Klevv,Klevv Cras V RGB White 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-cras-v-32gb-ddr5-kd5agua80-60a300j,60999
+2026-12-16,RAM,DDR5 32GB kit 6000,Klevv,Klevv Cras V RGB 32GB (16GBx2) 6000MHz CL28 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-cras-v-32gb-ddr5-kd5agua80-60b280g,61499
+2026-12-16,RAM,DDR5 32GB kit 6400,Teamgroup,TeamGroup T-Create Expert DDR5 32GB (16GB x 2) 6400MHz CL32 RAM,https://mdcomputers.in/product/teamgroup-t-create-expert-ram-32gb-ctced532g6400hc32adc01,61960
+2026-12-16,RAM,DDR5 32GB kit 6400,Klevv,Klevv Cras V RGB White 32GB (16GBx2) 6400MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-cras-v-32gb-ddr5-kd5agua80-64b300j,61999
+2026-12-16,RAM,DDR5 16GB 5600,Kingston,Kingston Server Premier ECC Unbuffered DIMM 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/kingston-server-premier-ecc-ram-ksm56e46bs8km-16ha,62140
+2026-12-16,RAM,DDR5 16GB 5600,Kingston,Kingston Server Premier ECC Registered DIMM 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/kingston-server-premier-ecc-ram-ksm56r46bs8-16ha,62140
+2026-12-16,RAM,DDR5 32GB kit 6000,Adata,Adata XPG Lancer Blade 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3016g-dtlabbk,63999
+2026-12-16,RAM,DDR5 32GB 6000,Adata,Adata XPG Lancer White 32GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3032g-slabwh,65999
+2026-12-16,RAM,DDR5 32GB 6000,Adata,Adata XPG Lancer RGB 32GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3032g-slabrwh,67299
+2026-12-16,RAM,DDR5 32GB 6000,Adata,Adata XPG Lancer Blade RGB 32GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3032g-slabrbk,67299
+2026-12-16,RAM,DDR5 32GB kit 6000,Teamgroup,TEAMGROUP Delta RGB DDR5 32GB (16GB x 2) 6000MHz CL30 RAM,https://mdcomputers.in/product/teamgroup-ram-delta-ddr5-32gb-ff3d532g6000hc30dc01,67299
+2026-12-16,RAM,DDR5 32GB kit 6000,Kingston,Kingston Fury Beast RGB White EXPO 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-32gb-ddr5-kf560c30bweak2-32,67480
+2026-12-16,RAM,DDR5 32GB kit 6000,Kingston,Kingston Fury Beast RGB EXPO 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-32gb-ddr5-kf560c30bbeak2-32,70999
+2026-12-16,RAM,DDR5 64GB kit 6000,Klevv,Klevv CRAS V RGB 64GB (32GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-cras-v-rgb-64gb-ddr5-kd5bgua80-60a300g,126999
+2026-12-16,RAM,DDR5 64GB kit 6000,Klevv,Klevv Cras V RGB White 64GB (32GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/klevv-ram-cras-v-64gb-ddr5-kd5bgua80-60a300j,127599
+2026-12-16,RAM,DDR5 32GB 5600,Kingston,Kingston Server Premier ECC Registered DIMM 32GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/kingston-server-premier-ecc-ram-ksm56r46bd8-32ha,130180
+2026-12-16,RAM,DDR5 64GB kit 6000,Teamgroup,Teamgroup T-Create Expert 64GB (32GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-create-expert-64gb-ddr5-ctced564g6000hc30cdc01,130899
+2026-12-16,RAM,DDR5 64GB kit 6000,Teamgroup,TeamGroup T-Force Delta RGB DDR5 64GB (32GB x 2) 6000MHz CL30 RAM,https://mdcomputers.in/product/teamgroup-t-force-delta-rgb-ram-64gb-ff3d564g6000hc30cdc01,136299
+2026-12-16,RAM,DDR5 96GB kit 6400,Teamgroup,TeamGroup T-Create Expert DDR5 96GB (48GB x 2) 6400MHz CL32 RAM,https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01,176499
+2026-12-16,SSD,256GB SATA,Ant,Ant Esports 690 Neo 256GB SSD,https://mdcomputers.in/product/ant-esports-690-neo-256gb-sata-ssd,3590
+2026-12-16,SSD,256GB SATA,Verbatim,Verbatim Vi550 S3 256GB SATA SSD,https://mdcomputers.in/product/verbatim-vi550-s3-256gb-sata-ssd-49351,3599
+2026-12-16,SSD,1000GB SATA,Teamgroup,Teamgroup T-Force Vulcan Z 1TB SSD,https://mdcomputers.in/product/teamgroup-t-force-vulcan-z-1tb-ssd-t253tz001t0c101,13780
+2026-12-16,SSD,512GB SATA,Kingston,Kingston KC600 SATA Rev 3.0 512GB SSD,https://mdcomputers.in/product/kingston-kc600-512gb-ssd-skc600-512g,15470
+2026-12-16,SSD,1000GB SATA,Adata,Adata Ultimate SU650 1TB SSD,https://mdcomputers.in/product/adata-ultimate-su650-1tb-ssd-asu650ss-1tt-r,15999
+2026-12-16,SSD,500GB SATA,Samsung,Samsung 870 EVO 500GB SSD,https://mdcomputers.in/product/samsung-870-evo-500gb-ssd-mz-77e500bw,19780
+2026-12-16,SSD,1000GB SATA,Samsung,Samsung 870 Evo 1TB SSD,https://mdcomputers.in/product/samsung-870-evo-1tb-ssd-mz-77e1t0bw,31599
+2026-12-16,SSD,2000GB Gen4,Wd,WD Black SN7100 NVMe 2TB Gen4 SSD,https://mdcomputers.in/product/wd-black-sn7100-2tb-nvme-ssd-wds200t4x0e,33000
+2026-12-16,Power Supply,1000W Platinum,Gigabyte,GIGABYTE Aorus Elite 1000W Platinum ICE Fully Modular Smps,https://mdcomputers.in/product/gigabyte-aorus-elite-1000w-platinum-smps-gp-ae1000pm-pg5-ice,18150
+2026-12-16,Power Supply,1200W Gold,Nzxt,Nzxt C1200 Gold Fully Modular ATX 3.1 SMPS,https://mdcomputers.in/product/nzxt-c1200-gold-modular-smps-pa-2g2bb-uk,19900
+2026-12-16,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 481 Wood White ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-elite-481-wood-mini-tower-cabinet-e481-whnn-s00,5500
+2026-12-16,Case,Mid Tower E-ATX,Nzxt,Nzxt H5 Flow RGB 2024 Edition E-ATX White Mid Tower Case,https://mdcomputers.in/product/nzxt-h5-flow-rgb-mid-tower-cabinet-cc-h52fw-r1,10150
+2026-12-16,Case,Mid Tower E-ATX,Nzxt,Nzxt H9 Flow RGB Plus 2025 Edition E-ATX Mid Tower Case,https://mdcomputers.in/product/nzxt-h9-flow-mid-tower-cabinet-cm-h92fb-p1,27000
