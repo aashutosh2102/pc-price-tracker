@@ -1,10 +1,10 @@
 {
-  "ran_at_utc": "2026-12-18 09:37",
+  "ran_at_utc": "2026-12-19 09:14",
   "runner": "GitHub Actions",
   "trigger": "schedule",
   "blocked_requests": 1,
   "prices_saved_lines": [
     "Saved 8 price(s).",
-    "Saved 1231 products. Baseline scan: 2026-10-18"
+    "Saved 1241 products. Baseline scan: 2026-10-18"
   ]
 }
