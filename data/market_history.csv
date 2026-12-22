@@ -6561,3 +6561,135 @@ date,category,key,brand,name,url,price
 2026-12-21,Case,Mid Tower ATX,Hyte,Hyte Y40 TG White ATX Mid Tower Case,https://mdcomputers.in/product/hyte-y40-white-mid-tower-cabinet,11899
 2026-12-21,Case,Mid Tower E-ATX,Corsair,Corsair Frame 4500X RS-R ARGB Panoramic Glass E-ATX Mid Tower Case,https://mdcomputers.in/product/corsair-frame-4500x-rs-r-argb-mid-tower-cabinet-cc-9011314-ww,16550
 2026-12-21,Case,Mid Tower E-ATX,Fractal,Fractal Design Meshify 2 Solid E-ATX Mid Tower Case,https://mdcomputers.in/product/fractal-design-meshify-2-solid-mid-tower-cabinet-fd-c-mes2a-01,20100
+2026-12-22,CPU,Ryzen 5 7500X3D,Amd,AMD Ryzen 5 7500X3D Open Box OEM Processor,https://mdcomputers.in/product/amd-ryzen-5-7500x3d-oem-desktop-processor-100-000001904,24899
+2026-12-22,GPU,RTX 5060 Ti 16GB,Asus,ASUS Dual RTX 5060 Ti OC Edition 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rtx5060ti-o16g,101999
+2026-12-22,GPU,RTX 3050 8GB,Msi,MSI RTX 3050 Ventus 2X XS OC 8GB Graphics Card,https://mdcomputers.in/product/msi-ventus-graphics-card-rtx-3050-2x-xs-8g-oc,41499
+2026-12-22,GPU,RX 7600,Gigabyte,Gigabyte RX 7600 Gaming OC 8GB Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-r76gaming-oc-8gd,42699
+2026-12-22,GPU,RTX 5060 Ti 8GB,Msi,MSI RTX 5060 Ti Ventus 3X OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-ventus-graphics-card-rtx-5060-ti-3x-oc-g506t-8v3c,69399
+2026-12-22,GPU,RX 9060 XT 16GB,Gigabyte,Gigabyte RX 9060 XT Gaming OC 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-r9060xtgaming-oc-16gd,70199
+2026-12-22,GPU,RX 9070 GRE,Asus,ASUS Prime Radeon RX 9070 GRE EVO OC 12GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rx9070gre-o12g-evo,70999
+2026-12-22,GPU,RX 9070 GRE,Gigabyte,Gigabyte RX 9070 GRE Gaming OC 12GB GDDR6 Graphics Card,https://mdcomputers.in/product/gigabyte-radeon-rx-9070-gpu-gv-r907gregaming-oc-12gd,71599
+2026-12-22,GPU,RTX 5070,Msi,MSI Geforce RTX 5070 Ventus 2X OC 12G GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5070-ventus-2x-oc-graphics-card-g5070-12v2c,108899
+2026-12-22,GPU,RTX 5070 Ti,Msi,MSI RTX 5070 Ti Ventus 3X OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5070-ti-ventus-3x-oc-graphics-card-g507t-16v3c,159299
+2026-12-22,GPU,RTX 5090,Msi,MSI RTX 5090 Suprim SOC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5090-suprim-soc-graphics-card-g5090-32sps,820199
+2026-12-22,Motherboard,B550 mATX,Msi,MSI B550M-A Pro Motherboard,https://mdcomputers.in/product/msi-b550m-a-pro-motherboard,6599
+2026-12-22,Motherboard,A520 mATX,Msi,MSI PRO A520M-S M-ATX DDR4 Motherboard,https://mdcomputers.in/product/msi-pro-a520m-s-motherboard,4900
+2026-12-22,Motherboard,H610 mATX,Asrock,ASRock H610M-X D5 M-ATX Motherboard,https://mdcomputers.in/product/asrock-h610m-x-d5-motherboard,5799
+2026-12-22,Motherboard,H610 mATX,Msi,MSI PRO H610M-S M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-h610m-s-motherboard,5919
+2026-12-22,Motherboard,H610 mATX,Msi,Msi Pro H610M-S DDR4 II M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-h610m-s-ddr4-ii-motherboard,5999
+2026-12-22,Motherboard,H610 mATX,Msi,MSI Pro H610M-S DDR4 Motherboard,https://mdcomputers.in/product/msi-pro-h610m-s-ddr4-motherboard,5999
+2026-12-22,Motherboard,B450 mATX,Msi,MSI B450M-A Pro Max II Motherboard,https://mdcomputers.in/product/msi-b450m-a-pro-max-ii-motherboard,6250
+2026-12-22,Motherboard,H610 mATX,Msi,MSI Pro H610M-E DDR5 Motherboard,https://mdcomputers.in/product/msi-pro-h610m-e-motherboard,6499
+2026-12-22,Motherboard,H410 mATX,Msi,MSI H410M-A PRO Motherboard,https://mdcomputers.in/product/msi-h410m-a-pro-motherboard,7450
+2026-12-22,Motherboard,H810 mATX,Msi,MSI Pro H810M-E M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-h810m-e-motherboard,7899
+2026-12-22,Motherboard,A520 mATX,Msi,MSI MAG A520M VECTOR WIFI M-ATX Motherboard,https://mdcomputers.in/product/msi-mag-a520m-vector-wifi-motherboard,7999
+2026-12-22,Motherboard,B760 mATX,Msi,MSI Pro B760M-E DDR4 Motherboard,https://mdcomputers.in/product/msi-pro-b760m-e-ddr4-motherboard,8150
+2026-12-22,Motherboard,H610 mATX,Msi,MSI Pro H610M-G WIFI Motherboard,https://mdcomputers.in/product/msi-pro-h610m-g-wifi-motherboard,8350
+2026-12-22,Motherboard,H610 mATX,Msi,Msi Pro H610M-S WIFI DDR4 II M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-h610m-s-wifi-ddr4-ii-motherboard,8500
+2026-12-22,Motherboard,H610 mATX,Msi,MSI PRO H610M-S WIFI DDR4 Motherboard,https://mdcomputers.in/product/msi-pro-h610m-s-wifi-ddr4-motherboard,8550
+2026-12-22,Motherboard,H810 mATX,Msi,MSI PRO H810M-B DDR5 M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-h810m-b-motherboard,8899
+2026-12-22,Motherboard,B860 mATX,Msi,Msi Pro B860M-S M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b860m-s-motherboard,8900
+2026-12-22,Motherboard,B760 mATX,Msi,MSI Pro B760M-E Motherboard,https://mdcomputers.in/product/msi-pro-b760m-e-motherboard,8999
+2026-12-22,Motherboard,B550 mATX,Msi,MSI PRO B550M-P M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b550m-p-motherboard,9000
+2026-12-22,Motherboard,mATX,Msi,Msi Pro A620AM-G Evo WiFi M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-a620am-g-evo-wifi-motherboard,9299
+2026-12-22,Motherboard,B550 mATX,Msi,Msi Pro B550M-P WIFI6E Motherboard,https://mdcomputers.in/product/msi-pro-b550m-p-wifi6e-motherboard,9600
+2026-12-22,Motherboard,B850 mATX,Msi,MSI Pro B850M-E EVO M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b850m-e-evo-motherboard,10350
+2026-12-22,Motherboard,B650 mATX,Msi,MSI B650M Bomber WIFI M-ATX Motherboard,https://mdcomputers.in/product/msi-b650m-bomber-wifi-motherboard,11000
+2026-12-22,Motherboard,B760 mATX,Msi,MSI B760M Bomber WIFI M-ATX Motherboard,https://mdcomputers.in/product/msi-b760m-bomber-wifi-motherboard,11599
+2026-12-22,Motherboard,B850 mATX,Msi,MSI Pro B850M-G M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b850m-g-motherboard,11650
+2026-12-22,Motherboard,B760 mATX,Msi,MSI B760M Bomber WIFI DDR4 Motherboard,https://mdcomputers.in/product/msi-b760m-bomber-wifi-ddr4-motherboard,11699
+2026-12-22,Motherboard,B760 mATX,Msi,MSI Pro B760M-P DDR4 M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b760m-p-ddr4-motherboard,11999
+2026-12-22,Motherboard,B760 mATX,Msi,MSI Pro B760M-P DDR5 M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b760m-p-motherboard,12000
+2026-12-22,Motherboard,B850 mATX,Msi,MSI PRO B850M-P M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b850m-p-motherboard,13200
+2026-12-22,Motherboard,H810 mATX,Msi,MSI H810M Gaming WIFI6E M-ATX Motherboard,https://mdcomputers.in/product/msi-h810m-gaming-wifi6e-motherboard,13499
+2026-12-22,Motherboard,B850 mATX,Msi,MSI B850M Gaming WIFI7 DDR5 M-ATX Motherboard,https://mdcomputers.in/product/msi-b850m-gaming-wifi-motherboard,14500
+2026-12-22,Motherboard,B860 mATX,Msi,MSI B860M Gaming WIFI7 M-ATX Motherboard,https://mdcomputers.in/product/msi-b860m-gaming-wifi-motherboard,14699
+2026-12-22,Motherboard,H810 ITX,Msi,MSI Pro H810I WiFi7 DDR5 M-ITX Motherboard,https://mdcomputers.in/product/msi-pro-h810i-wifi-motherboard,14799
+2026-12-22,Motherboard,B760 mATX,Msi,MSI Pro B760M-A WIFI DDR5 Motherboard,https://mdcomputers.in/product/msi-pro-b760m-a-wifi-ddr5-motherboard,15200
+2026-12-22,Motherboard,B550 ATX,Msi,MSI B550 Gaming WiFi6E DDR4 ATX Motherboard,https://mdcomputers.in/product/msi-b550-gaming-wifi6e-motherboard,15650
+2026-12-22,Motherboard,B850 ATX,Msi,MSI Pro B850-S WiFi6E ATX Motherboard,https://mdcomputers.in/product/msi-pro-b850s-wifi6e-motherboard,16250
+2026-12-22,Motherboard,B860 mATX,Msi,MSI Pro B860M-P WIFI6E M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b860m-p-wifi6e-motherboard,16499
+2026-12-22,Motherboard,B850 mATX,Msi,MSI Pro B850M-P WIFI M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b850m-p-wifi-motherboard,16950
+2026-12-22,Motherboard,B760 mATX,Msi,MSI B760M Gaming Plus WiFi6E GEN5 M-ATX Motherboard,https://mdcomputers.in/product/msi-b760m-gaming-plus-wifi-gen5-motherboard,17200
+2026-12-22,Motherboard,B760 mATX,Msi,MSI B760M Gaming Plus WiFi6E DDR4 M-ATX Motherboard,https://mdcomputers.in/product/msi-b760m-gaming-plus-wifi-ddr4-motherboard,17250
+2026-12-22,Motherboard,B860 mATX,Msi,MSI Pro B860M-A WiFi6E M-ATX Motherboard,https://mdcomputers.in/product/msi-pro-b860m-a-wifi6e-motherboard,17499
+2026-12-22,Motherboard,B850 ATX,Msi,MSI B850 Gaming Plus WIFI6E ATX Motherboard,https://mdcomputers.in/product/msi-b850-gaming-plus-wifi6e-motherboard,17799
+2026-12-22,Motherboard,B850 ATX,Msi,MSI B850 Gaming Pro WIFI6E DDR5 ATX Motherboard,https://mdcomputers.in/product/msi-b850-gaming-pro-wifi6e-motherboard,17799
+2026-12-22,Motherboard,B860 mATX,Msi,MSI B860M Gaming Plus WIFI6E M-ATX Motherboard,https://mdcomputers.in/product/msi-gaming-b860m-plus-wifi6e-motherboard,17800
+2026-12-22,Motherboard,B760 ATX,Msi,MSI B760 Gaming Plus WIFI DDR5 Motherboard,https://mdcomputers.in/product/msi-b760-gaming-plus-wifi-motherboard,18100
+2026-12-22,Motherboard,B650 mATX,Msi,MSI B650M Project Zero WIFI M-ATX Motherboard,https://mdcomputers.in/product/msi-b650m-project-zero-wifi-motherboard,18550
+2026-12-22,Motherboard,B850 ATX,Msi,MSI B850 Gaming Plus WIFI ATX Motherboard,https://mdcomputers.in/product/msi-b850-gaming-plus-wifi-motherboard,18800
+2026-12-22,Motherboard,B860 ATX,Msi,MSI Pro B860-P WIFI ATX Motherboard,https://mdcomputers.in/product/msi-pro-b860-p-wifi-motherboard,19299
+2026-12-22,Motherboard,B860 ATX,Msi,MSI B860 Gaming Plus WIFI ATX Motherboard,https://mdcomputers.in/product/msi-b860-gaming-plus-wifi-motherboard,21800
+2026-12-22,Motherboard,Z790 ATX,Msi,MSI Pro Z790-P WIFI Motherboard,https://mdcomputers.in/product/msi-pro-z790-p-wifi-motherboard,21800
+2026-12-22,Motherboard,B650 ATX,Msi,MSI MPG B650 Edge WIFI ATX Motherboard,https://mdcomputers.in/product/msi-mpg-b650-edge-wifi-motherboard,21999
+2026-12-22,Motherboard,B860 mATX,Msi,MSI MAG B860M Mortar WiFi DDR5 M-ATX Motherboard,https://mdcomputers.in/product/msi-mag-b860m-mortar-wifi-motherboard,22350
+2026-12-22,Motherboard,B850 ATX,Msi,MSI MAG B850 Tomahawk WiFi7 ATX Motherboard,https://mdcomputers.in/product/msi-mag-b850-tomahawk-wifi-motherboard,23299
+2026-12-22,Motherboard,X870E ATX,Msi,MSI Pro X870E-S Evo WIFI ATX Motherboard,https://mdcomputers.in/product/msi-pro-x870e-s-evo-wifi-motherboard,23399
+2026-12-22,Motherboard,Z890 ATX,Msi,MSI Pro Z890-P WiFi6E ATX Motherboard,https://mdcomputers.in/product/msi-pro-z890-p-wifi6e-motherboard,23750
+2026-12-22,Motherboard,Z890 ATX,Msi,MSI Pro Z890-S WIFI6E ATX Motherboard,https://mdcomputers.in/product/msi-pro-z890-s-wifi6e-motherboard,23800
+2026-12-22,Motherboard,Z790 ATX,Msi,MSI Z790 Gaming Plus WIFI Motherboard,https://mdcomputers.in/product/msi-z790-gaming-plus-wifi-motherboard,24100
+2026-12-22,Motherboard,X870E ATX,Msi,MSI MAG X870E Gaming MAX Wifi7 ATX Motherboard,https://mdcomputers.in/product/msi-mag-x870e-gaming-max-wifi-motherboard,24200
+2026-12-22,Motherboard,B860 ATX,Msi,MSI MAG B860 Tomahawk WIFI ATX Motherboard,https://mdcomputers.in/product/msi-mag-b860-tomahawk-wifi-motherboard,24700
+2026-12-22,Motherboard,B850 ATX,Msi,MSI MAG B850 Tomahawk Max WIFI ATX Motherboard,https://mdcomputers.in/product/msi-mag-b850-tomahawk-max-wifi-motherboard,24999
+2026-12-22,Motherboard,Z890 ATX,Msi,MSI Z890 Gaming WiFi6E ATX Motherboard,https://mdcomputers.in/product/msi-z890-gaming-wifi6e-motherboard,25250
+2026-12-22,Motherboard,X870E ATX,Msi,MSI X870E Gaming Plus WIFI ATX Motherboard,https://mdcomputers.in/product/msi-x870e-gaming-plus-wifi-motherboard,25499
+2026-12-22,Motherboard,Z890 ATX,Msi,Msi Z890 Gaming Plus WiFi6E ATX Motherboard,https://mdcomputers.in/product/msi-z890-gaming-plus-wifi6e-motherboard,26200
+2026-12-22,Motherboard,Z890 ATX,Msi,MSI Z890 Gaming Plus WIFI Motherboard,https://mdcomputers.in/product/msi-z890-gaming-plus-wifi-motherboard,26500
+2026-12-22,Motherboard,Z790 ATX,Msi,MSI Pro Z790-A WiFi 6E II ATX Motherboard,https://mdcomputers.in/product/msi-pro-z790-a-wifi-ii-motherboard,27400
+2026-12-22,Motherboard,Z890 ATX,Msi,MSI Pro Z890-A WIFI Motherboard,https://mdcomputers.in/product/msi-pro-z890-a-wifi-motherboard,28799
+2026-12-22,Motherboard,X870E ATX,Msi,MSI Mag X870E Gaming Plus Max Wifi S ATX Motherboard,https://mdcomputers.in/product/msi-mag-x870e-gaming-plus-max-wifi-s-motherboard,31000
+2026-12-22,Motherboard,Z890 ATX,Msi,MSI Mag Z890 Tomahawk WIFI ATX Motherboard,https://mdcomputers.in/product/msi-mag-z890-tomahawk-wifi-motherboard,32300
+2026-12-22,Motherboard,X870E ATX,Msi,MSI MAG X870E Tomahawk WIFI ATX Motherboard,https://mdcomputers.in/product/msi-mag-x870e-tomahawk-wifi-motherboard,35999
+2026-12-22,Motherboard,X870E ATX,Msi,MSI MAG X870E Tomahawk MAX WIFI7 ATX Motherboard,https://mdcomputers.in/product/msi-mag-x870e-tomahawk-max-wifi-motherboard,37450
+2026-12-22,Motherboard,Z890 ATX,Msi,MSI MPG Z890 Edge TI WIFI Motherboard,https://mdcomputers.in/product/msi-mpg-z890-edge-ti-wifi-motherboard,43150
+2026-12-22,Motherboard,X870E ATX,Msi,MSI MPG X870E Carbon WIFI ATX Motherboard,https://mdcomputers.in/product/msi-mpg-x870e-carbon-wifi-motherboard,49000
+2026-12-22,Motherboard,X870E ATX,Msi,MSI MPG X870E Carbon Max WiFi7 ATX Motherboard,https://mdcomputers.in/product/msi-mpg-x870e-carbon-max-wifi-motherboard,52700
+2026-12-22,Motherboard,X870E ATX,Msi,MSI Meg X870E ACE Max WiFi7 ATX Motherboard,https://mdcomputers.in/product/msi-meg-x870e-ace-max-motherboard,63500
+2026-12-22,Motherboard,X870E ATX,Msi,MSI MEG X870E Ace Max Draco Epic Edition WIFI7 ATX Motherboard,https://mdcomputers.in/product/msi-meg-x870e-ace-max-draco-epic-edition-motherboard,65499
+2026-12-22,CPU Cooler,Liquid,Ant,Ant Esports Glacius-240D ARGB CPU Liquid Cooler with LCD Display,https://mdcomputers.in/product/ant-esports-glacius-240d-argb-liquid-cooler,6190
+2026-12-22,CPU Cooler,Liquid,Arctic,Arctic Liquid Freezer III Pro 240mm CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-240mm-liquid-cooler-acfre00178a,7450
+2026-12-22,CPU Cooler,Liquid 360mm,Asus,Asus ROG Ryujin III 360 ARGB Extreme 360mm CPU Liquid Cooler,https://mdcomputers.in/product/asus-rog-ryujin-iii-extreme-360mm-liquid-cooler,34550
+2026-12-22,CPU Cooler,Air,Thermaltake,Thermaltake UX100 ARGB CPU Air Cooler,https://mdcomputers.in/product/thermaltake-ux100-cpu-air-cooler-cl-p064-al12sw-a,1149
+2026-12-22,CPU Cooler,Air,Cooler,Cooler Master Elite 502 ARGB E-ATX Mid Tower Case,https://mdcomputers.in/product/coolermaster-elite-502-argb-mid-tower-cabinet,5700
+2026-12-22,CPU Cooler,Liquid,Cooler,Cooler Master MasterLiquid 240L Core 240mm CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-core-240mm-liquid-cooler-mlw-d24m-a17pk-r1,4900
+2026-12-22,CPU Cooler,Liquid 240mm,Cooler,Cooler Master MasterLiquid Core NEX 240 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-masterliquid-core-nex-240mm-cpu-cooler,5800
+2026-12-22,CPU Cooler,Liquid,Cooler,Cooler Master MasterLiquid 360mm Core II ARGB CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-360mm-liquid-cooler-mlw-d36m-a18pa-r1,7310
+2026-12-22,CPU Cooler,Liquid,Cooler,Cooler Master MasterLiquid Core NEX 360mm ARGB White CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-masterliquid-core-nex-360mm-white-cpu-cooler,7665
+2026-12-22,CPU Cooler,Liquid,Cougar,Cougar Poseidon Vistek ARGB 360mm CPU Liquid Cooler with Digital Display,https://mdcomputers.in/product/cougar-poseidon-vistek-cpu-liquid-cooler-cgr-psdvargb-b-360,7899
+2026-12-22,CPU Cooler,Liquid 240mm,Arctic,Arctic Liquid Freezer III Pro 240 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-240mm-liquid-cooler-acfre00182a,8630
+2026-12-22,CPU Cooler,Liquid 360mm,Cooler,Cooler Master MasterLiquid Core NEX Digital 360 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/cooler-master-masterliquid-core-nex-digital-360mm-cpu-cooler,8780
+2026-12-22,CPU Cooler,Liquid 280mm,Arctic,Arctic Liquid Freezer III Pro 280 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-280mm-cpu-cooler-acfre00183a,8800
+2026-12-22,CPU Cooler,Liquid,Arctic,Arctic Liquid Freezer III 280mm ARGB White CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-wh-280mm-cooler-acfre00151a,9324
+2026-12-22,CPU Cooler,Liquid 360mm,Arctic,Arctic Liquid Freezer III Pro 360 CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-360mm-liquid-cooler-acfre00180a,9450
+2026-12-22,CPU Cooler,Liquid 360mm,Arctic,Arctic Liquid Freezer III Pro 360 ARGB Black CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-bk-360mm-liquid-cooler-acfre00184a,10919
+2026-12-22,CPU Cooler,Liquid,Cougar,Cougar Poseidon Vistek Pro 360mm ARGB CPU Liquid Cooler with LCD Display,https://mdcomputers.in/product/cougar-poseidon-vistek-pro-cpu-liquid-cooler-cgr-psdvprgb-b-360,12150
+2026-12-22,CPU Cooler,Liquid,Cougar,Cougar Poseidon Vistek Pro 360mm ARGB White CPU Liquid Cooler with LCD Display,https://mdcomputers.in/product/cougar-poseidon-vistek-pro-cpu-liquid-cooler-cgr-psdvprgb-w-360,12480
+2026-12-22,CPU Cooler,Liquid,Thermaltake,Thermaltake TH360 V3 Ultra ARGB Sync Snow White 360mm CPU Liquid Cooler,https://mdcomputers.in/product/thermaltake-th360-v3-ultra-snow-liquid-cooler-cl-w476-pl12sw-a,13799
+2026-12-22,CPU Cooler,Liquid,Arctic,Arctic Liquid Freezer III Pro 420mm CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-420mm-liquid-cooler-acfre00181a,14399
+2026-12-22,CPU Cooler,Liquid,Arctic,Arctic Liquid Freezer III Pro 420mm ARGB CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-420mm-liquid-cooler-acfre00185a,16140
+2026-12-22,CPU Cooler,Liquid 420mm,Arctic,Arctic Liquid Freezer III Pro 420 ARGB White CPU Liquid Cooler,https://mdcomputers.in/product/arctic-liquid-freezer-iii-pro-wh-420mm-cooler-acfre00189a,17224
+2026-12-22,CPU Cooler,Liquid 280mm,Thermaltake,Thermaltake Toughliquid Ultra 280 RGB 280mm CPU Liquid Cooler,https://mdcomputers.in/product/thermaltake-toughliquid-280mm-liquid-cooler-cl-w371-pl14sw-a,18799
+2026-12-22,Power Supply,650W Unrated,Ant,ANT Esports VS650L SMPS,https://mdcomputers.in/product/ant-esports-vs650l-black-smps,2599
+2026-12-22,Power Supply,750W Bronze,Thermaltake,Thermaltake Smart BX1 750W 80 Plus Bronze SMPS,https://mdcomputers.in/product/thermaltake-smart-bx1-bronze-smps-ps-spd-0750nnsabe-1,5599
+2026-12-22,Power Supply,750W Gold,Corsair,Corsair RM750e ATX 3.1 Gold Fully Modular SMPS,https://mdcomputers.in/product/corsair-rm750e-cybenetics-gold-modular-smps-cp-9020295-in,9600
+2026-12-22,Power Supply,750W Gold,Corsair,Corsair RM750e ATX 3.1 Gold Fully Modular White SMPS,https://mdcomputers.in/product/corsair-rm750e-gold-modular-smps-cp-9020292-in,9950
+2026-12-22,Power Supply,1050W Gold,Thermaltake,Thermaltake Toughpower GF A3 1050 Watt Gold ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gf-a3-1050w-gold-atx-3-1-modular-smps,12799
+2026-12-22,Power Supply,1650W Gold,Thermaltake,Thermaltake Toughpower GF3 1650W TT Premium Edition ATX 3.0 SMPS - 1650 Watt 80 Plus Gold SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gold-modular-smps-ps-tpd1650fnfagd-4,30099
+2026-12-22,Case,Mid Tower ATX,Cooler,Cooler Master Elite 681 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-elite-681-mid-tower-cabinet-e681-khnn-s00,5850
+2026-12-22,Case,Mid Tower ATX,Ant,Ant Esports Si27 ATX Mid Tower Case,https://mdcomputers.in/product/ant-esports-si27-mid-tower-cabinet,2089
+2026-12-22,Case,Mid Tower ATX,Cougar,Cougar MX110 RGB ATX Mid Tower Case,https://mdcomputers.in/product/cougar-mx110-rgb-mid-tower-cabinet,3740
+2026-12-22,Case,Mid Tower ATX,Cougar,Cougar Airface Pure RGB ATX Mid Tower Case,https://mdcomputers.in/product/cougar-airface-pure-mid-tower-cabinet-cgr-2ga5b-rgb,3890
+2026-12-22,Case,Mini Tower M-ATX,Cougar,Cougar FV150 Mini M-ATX Mini Tower Case,https://mdcomputers.in/product/cougar-fv150-mini-cabinet-cgr-2qa6b-rgb,4090
+2026-12-22,Case,Mid Tower ATX,Coco,Coco Sports RAMPAGE 3000D White ARGB ATX Mid Tower Case,https://mdcomputers.in/product/coconut-rampage-3000d-argb-white-mid-tower-cabinet,4159
+2026-12-22,Case,Mid Tower ATX,Cougar,Cougar Airface Pure Pro ARGB ATX Mid Tower Case,https://mdcomputers.in/product/cougar-airface-pure-pro-mid-tower-cabinet-cgr-2ga5b-p,5180
+2026-12-22,Case,Mid Tower,Cougar,Cougar Airface 180 ARGB CEB Mid Tower Case,https://mdcomputers.in/product/cougar-airface-180-mid-tower-cabinet-cgr-5va4b-rgb,5820
+2026-12-22,Case,Mid Tower ATX,Thermaltake,Thermaltake View 380 TG ARGB ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-380-tg-mid-tower-cabinet-ca-1z2-00m1wn-00,5899
+2026-12-22,Case,Mid Tower ATX,Ant,ANT Esports Crystal X7 Pro Max ARGB ATX Mid Tower Case,https://mdcomputers.in/product/ant-esports-crystal-x7-pro-max-mid-tower-cabinet,6599
+2026-12-22,Case,Mid Tower,Cougar,Cougar CFV235 ARGB CEB Mid Tower Case,https://mdcomputers.in/product/cougar-cfv235-mid-tower-cabinet-cgr-2da4b,10799
+2026-12-22,Case,Mid Tower,Cougar,Cougar CFV235 ARGB White CEB Mid Tower Case,https://mdcomputers.in/product/cougar-cfv235-white-mid-tower-cabinet-cgr-2da4w,11299
+2026-12-22,Case,Mid Tower E-ATX,Thermaltake,Thermaltake CTE E550 TG Matcha Green E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-cte-e550-tg-mid-tower-cabinet-ca-1z8-00mewn-00,11399
+2026-12-22,Case,Mid Tower ATX,Cougar,Cougar Omnyx ARGB ATX Mid Tower Case,https://mdcomputers.in/product/cougar-omnyx-mid-tower-cabinet-cgr-2wa3b-rgb,13299
+2026-12-22,Case,Mid Tower E-ATX,Hyte,Hyte Y50 RGB E-ATX White Mid Tower Case,https://mdcomputers.in/product/hyte-y50-rgb-mid-tower-cabinet-cs-hyte-y50rgb-ww,13300
+2026-12-22,Case,Mid Tower ATX,Cougar,Cougar Omnyx ARGB White ATX Mid Tower Case,https://mdcomputers.in/product/cougar-omnyx-wh-mid-tower-cabinet-cgr-2wa3w-rgb,13860
+2026-12-22,Case,Mid Tower E-ATX,Cougar,Cougar FV270 RGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/cougar-fv270-rgb-white-mid-tower-cabinet,18560
