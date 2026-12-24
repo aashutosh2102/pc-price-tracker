@@ -6766,3 +6766,29 @@ date,category,key,brand,name,url,price
 2026-12-23,Case,Mid Tower ATX,Cooler,Cooler Master Elite 681 White ARGB ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-elite-681-mid-tower-cabinet-e681-whnn-s00,6300
 2026-12-23,Case,Mid Tower ATX,Cooler,Cooler Master MasterBox MB520 Mesh ARGB ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterbox-mid-tower-cabinet-mb520-kgnn-s00,7800
 2026-12-23,Case,Mid Tower ATX,Thermaltake,Thermaltake View 380 XL TG ARGB ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-380-xl-tg-black-mid-tower-cabinet,9500
+2026-12-24,CPU,Core Ultra 5 225,Intel,Intel Core Ultra 5 225 Processor,https://mdcomputers.in/product/intel-ultra-5-225-bx80768225-desktop-processor,18800
+2026-12-24,GPU,RTX 5060 Ti 8GB,Msi,MSI RTX 5060 Ti Ventus 2X OC White Plus 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-ventus-graphics-card-rtx-5060-ti-2x-oc-wh-plus-g506t8v2cwp,65499
+2026-12-24,GPU,RTX 5060 Ti 8GB,Asus,Asus T1 RTX 5060 Ti OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-t1-graphics-card-rtx5060ti-o8g-gaming,71499
+2026-12-24,GPU,RX 7900 XT,Sapphire,Sapphire RX 7900 XT 20GB GDDR6 Graphics Card,https://mdcomputers.in/product/sapphire-graphics-card-rx-7900-xt-21323-01-20g,93499
+2026-12-24,GPU,RTX 5060 Ti 16GB,Msi,MSI RTX 5060 Ti Gaming Trio OC White 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5060-ti-gaming-trio-oc-graphics-card-g506t-16gtcw,120399
+2026-12-24,GPU,RTX 5070 Ti,Pny,PNY RTX 5070 Ti OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/pny-rtx-5070-ti-oc-graphics-card-vcg5070t16tfxpb1-o,150900
+2026-12-24,GPU,RTX 5080,Asus,ASUS Prime RTX 5080 EVO OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo,249999
+2026-12-24,GPU,RTX 5080,Gigabyte,Gigabyte RTX 5080 WindForce OC SFF 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-windforce-graphics-card-gv-n5080wf3oc-16gd,249999
+2026-12-24,GPU,NVIDIA RTX Pro 4500 Blackwell 32GB GDDR7 Workstation Graphics Card,Nvidia,NVIDIA RTX Pro 4500 Blackwell 32GB GDDR7 Workstation Graphics Card,https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000,548999
+2026-12-24,GPU,RTX 5090,Asus,Asus ROG Astral RTX 5090 OC Edition 20 32GB GDDR7 Graphics Card With Curved AMOLED Display,https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-p32g-edition-20,774786
+2026-12-24,RAM,DDR4 8GB 3200,Teamgroup,TeamGroup T-Force Delta RGB White 8GB 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-tf4d48g3200hc16f01,6820
+2026-12-24,RAM,DDR5 8GB 5200,Corsair,Corsair Vengeance 8GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-8gb-ddr5-cmk8gx5m1b5200c40,13955
+2026-12-24,RAM,DDR5 32GB kit 6000,Teamgroup,TEAMGROUP T-Create Expert DDR5 White 32GB (16GB x 2) 6000MHz CL38 RAM,https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc38gdc01,52899
+2026-12-24,RAM,DDR5 32GB kit 6000,V-Color,V-Color Manta XFinity RGB 32GB (16GB x 2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/v-color-ram-manta-xfinity-rgb-32gb-ddr5-tmxfl1660830kwk,54699
+2026-12-24,RAM,DDR5 32GB kit 6000,Teamgroup,TeamGroup T-Force Delta RGB White 32GB (16GBx2) 6000MHz CL38 DDR5 RAM,https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-ff4d532g6000hc38adc01,57699
+2026-12-24,RAM,DDR5 64GB kit 6000,V-Color,V-Color Manta XFinity RGB 64GB (32GBx2) 6000MHz DDR5 CL30 RAM,https://mdcomputers.in/product/v-color-ram-manta-xfinity-rgb-64gb-ddr5-tmxfl3260830kwk,116499
+2026-12-24,SSD,256GB SATA,Evm,EVM 256GB Sata SSD,https://mdcomputers.in/product/evm-256gb-2-5-inch-ssd,2650
+2026-12-24,SSD,240GB SATA,Adata,Adata Ultimate SU650 Internal 240GB SSD,https://mdcomputers.in/product/adata-su650-240gb-ssd-asu650ss-240gt-r,3380
+2026-12-24,SSD,1000GB Gen4,Samsung,Samsung 990 PRO 1TB M.2 NVMe Gen4 SSD,https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw,25100
+2026-12-24,CPU Cooler,Air,Deepcool,DeepCool AK700 Digital NYX 120mm CPU Air Cooler,https://mdcomputers.in/product/deepcool-ak700-digital-nyx-120mm-cpu-air-cooler,6400
+2026-12-24,Power Supply,850W Gold,Ant,Ant Esports FG850 V2 ATX 3.1 Gold Fully Modular SMPS,https://mdcomputers.in/product/ant-esports-fg850-v2-gold-modular-smps,7200
+2026-12-24,Power Supply,1000W Bronze,Antec,Antec CSK1000 PRO ATX 3.1 Bronze SMPS,https://mdcomputers.in/product/antec-csk1000-pro-bronze-modular-smps,8150
+2026-12-24,Case,Mid Tower ATX,Cooler,Cooler Master Elite 681 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-elite-681-mid-tower-cabinet-e681-khnn-s00,5900
+2026-12-24,Case,Mid Tower ATX,Deepcool,DeepCool CG530 4F White ARGB ATX Mid Tower Case,https://mdcomputers.in/product/deepcool-cg-series-4f-mid-tower-cabinet-r-cg530-whada4-g-1,6000
+2026-12-24,Case,Mid Tower E-ATX,Cooler,Cooler Master MasterFrame 600 Mesh ARGB Silver E-ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-600-mesh-silver-mid-tower-cabinet,17999
+2026-12-24,Case,Full Tower E-ATX,Cooler,Cooler Master HAF 700 EVO ARGB Titanium Grey E-ATX Full Tower Case,https://mdcomputers.in/product/cooler-master-haf-evo-full-tower-cabinet-h700e-ignn-s00,47000
