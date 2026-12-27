@@ -7093,3 +7093,57 @@ date,category,key,brand,name,url,price
 2026-12-26,Case,Mid Tower ATX,Dawg,Dawg Y 820 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/dawg-y-820-mid-tower-cabinet,20999
 2026-12-26,Case,Mid Tower E-ATX,Fractal,Fractal Design Torrent TG Light Tint E-ATX Mid Tower Case,https://mdcomputers.in/product/fractal-design-torrent-mid-tower-cabinet-fd-c-tor1a-01,25999
 2026-12-26,Case,Full Tower E-ATX,Cooler,Cooler Master HAF 700 EVO ARGB Titanium Grey E-ATX Full Tower Case,https://mdcomputers.in/product/cooler-master-haf-evo-full-tower-cabinet-h700e-ignn-s00,48000
+2026-12-27,CPU,Ryzen 7 7700X,Amd,AMD Ryzen 7 7700X Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-7-7700x-100-100000591wof-desktop-processor,25100
+2026-12-27,CPU,Core i7-12700,Intel,Intel Core i7-12700 Processor,https://mdcomputers.in/product/intel-i7-12700-bx8071512700-desktop-processor,30100
+2026-12-27,CPU,Core i3-14100,Intel,Intel Core i3-14100 Processor,https://mdcomputers.in/product/intel-i3-14100-bx8071514100-desktop-processor,14000
+2026-12-27,CPU,Ryzen 7 9800X3D,Amd,AMD Ryzen 7 9800X3D Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor,45600
+2026-12-27,GPU,RTX 5060,Galax,GALAX GeForce RTX 5060 1-Click OC V2 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/galax-graphics-card-rtx-5060-1-click-oc-v2-56nsn8mddxbo,57069
+2026-12-27,GPU,RTX 5070,Galax,GALAX GeForce RTX 5070 1-Click OC 2X 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/galax-rtx-5070-1-click-oc-2x-graphics-card-57non7mdbroc,111231
+2026-12-27,GPU,RTX 5070,Galax,Galax GeForce RTX 5070 EX Gamer 1-Click OC 12GB GDDR7 Graphics Card,https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex,114845
+2026-12-27,Motherboard,B850 mATX,Msi,MSI B850M Gaming WIFI7 DDR5 M-ATX Motherboard,https://mdcomputers.in/product/msi-b850m-gaming-wifi-motherboard,14350
+2026-12-27,Motherboard,B650 mATX,Msi,MSI B650M Gaming Plus WIFI M-ATX Motherboard,https://mdcomputers.in/product/msi-b650m-gaming-plus-wifi-motherboard,15950
+2026-12-27,Motherboard,B850 mATX,Msi,MSI B850M Gaming Plus WIFI6E M-ATX Motherboard,https://mdcomputers.in/product/msi-b850m-gaming-plus-wifi6e-motherboard,16200
+2026-12-27,Motherboard,B650 ATX,Gigabyte,Gigabyte B650 Eagle AX WIFI ATX Motherboard,https://mdcomputers.in/product/gigabyte-b650-eagle-ax-wifi-motherboard,16800
+2026-12-27,Motherboard,B550 ATX,Msi,MSI MAG B550 Tomahawk WIFI DDR4 ATX Motherboard,https://mdcomputers.in/product/msi-mag-b550-tomahawk-wifi-ddr4-motherboard,18499
+2026-12-27,Motherboard,Z890 ATX,Msi,MSI MAG Z890 Tomahawk WIFI II ATX Motherboard,https://mdcomputers.in/product/msi-mag-z890-tomahawk-wifi-ii-motherboard,32600
+2026-12-27,RAM,DDR5 16GB 6000,Crucial,Crucial Pro 16GB 6000MHz CL48 DDR5 RAM,https://mdcomputers.in/product/crucial-ram-pro-16gb-ddr5-cp16g60c48u5,24599
+2026-12-27,RAM,DDR5 8GB 5200,Corsair,Corsair Vengeance RGB 8GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-8gb-ddr5-cmh8gx5m1b5200c40,12820
+2026-12-27,SSD,128GB Gen3,Evm,EVM 128GB NVMe Gen3 SSD,https://mdcomputers.in/product/evm-128gb-nvme-ssd,2590
+2026-12-27,SSD,256GB NVMe,Adata,Adata Legend 710 Blue 256GB M.2 NVMe SSD,https://mdcomputers.in/product/adata-legend-710-256gb-nvme-ssd-aleg-710-256gcs,6599
+2026-12-27,CPU Cooler,Air,Msi,MSI MAG COREFROZR AA13 ARGB 120mm CPU Air Cooler,https://mdcomputers.in/product/msi-mag-corefrozr-aa13-cpu-air-cooler-306-7zwha11-l80,2250
+2026-12-27,CPU Cooler,Air,Msi,MSI MAG COREFROZR AA13 White ARGB 120mm CPU Air Cooler,https://mdcomputers.in/product/msi-mag-corefrozr-aa13-white-cpu-air-cooler-306-7zwha21-l80,2250
+2026-12-27,CPU Cooler,Air,Kingcool,Kingcool Mikros ARGB 120mm CPU Air Cooler,https://mdcomputers.in/product/kingcool-mikros-120mm-argb-cpu-air-cooler,1450
+2026-12-27,CPU Cooler,Liquid,Deepcool,Deepcool LE240 V2 ARGB 240mm CPU Liquid Cooler,https://mdcomputers.in/product/deepcool-le-240mm-liquid-cooler-r-le240-bkammc-g-2,5400
+2026-12-27,CPU Cooler,Air,Deepcool,DeepCool AK700 Digital NYX 120mm CPU Air Cooler,https://mdcomputers.in/product/deepcool-ak700-digital-nyx-120mm-cpu-air-cooler,6600
+2026-12-27,CPU Cooler,Liquid,Deepcool,Deepcool LE360 V2 ARGB 360mm CPU Liquid Cooler,https://mdcomputers.in/product/deepcool-le-360mm-liquid-cooler-r-le360-bkammc-g-2,7000
+2026-12-27,CPU Cooler,Liquid,Deepcool,Deepcool LE360 WH V2 ARGB 360mm CPU Liquid Cooler,https://mdcomputers.in/product/deepcool-le-360mm-liquid-cooler-r-le360-whammn-g-2,7215
+2026-12-27,CPU Cooler,Liquid,Deepcool,Deepcool LM360 ARGB CPU Liquid Cooler,https://mdcomputers.in/product/deepcool-360mm-liquid-cooler-r-lm360-bkdmmc-1,9700
+2026-12-27,Power Supply,850W Gold,Corsair,Corsair RM850e ATX 3.1 Gold Fully Modular SMPS,https://mdcomputers.in/product/corsair-rm850e-cybenetics-gold-modular-smps-cp-9020296-in,11100
+2026-12-27,Power Supply,650W Gold,Antec,Antec G650 Gold Semi Modular SMPS,https://mdcomputers.in/product/antec-g650-gold-smps,5000
+2026-12-27,Power Supply,850W Gold,Antec,Antec G850 Gold 850 Watt SMPS,https://mdcomputers.in/product/antec-g850-gold-smps,6650
+2026-12-27,Power Supply,1000W Gold,Dawg,Dawg P1000G Gold ATX 3.1 Fully Modular Smps,https://mdcomputers.in/product/dawg-p1000g-gold-modular-smps,10699
+2026-12-27,Power Supply,850W Platinum,Corsair,Corsair SF850 Platinum ATX 3.1 Fully Modular SFX SMPS,https://mdcomputers.in/product/corsair-sf850-platinum-modular-smps-cp-9020256-in,17500
+2026-12-27,Case,Mini Tower M-ATX,Antec,Antec ST10M TG M-ATX Mini Tower Case,https://mdcomputers.in/product/antec-st10m-tg-mini-tower-cabinet,1800
+2026-12-27,Case,Mid Tower ATX,Dawg,Dawg V 210 White ATX Mid Tower Case,https://mdcomputers.in/product/dawg-v210-white-mid-tower-cabinet,2052
+2026-12-27,Case,Mid Tower ATX,Dawg,Dawg X 430 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/dawg-x-430-mid-tower-cabinet,2940
+2026-12-27,Case,Mid Tower M-ATX,Dawg,Dawg V 350 White M-ATX Mid Tower Case,https://mdcomputers.in/product/dawg-v350-white-mid-tower-cabinet,3160
+2026-12-27,Case,Mid Tower ATX,Antec,Antec VX310 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/antec-vx310-argb-mid-tower-cabinet,3250
+2026-12-27,Case,Mid Tower ATX,Dawg,Dawg X 430 ARGB White ATX Mid Tower Case,https://mdcomputers.in/product/dawg-x-430-mid-tower-white-cabinet,3580
+2026-12-27,Case,Mid Tower M-ATX,Gigabyte,Gigabyte C102 Glass M-ATX Mid Tower Case,https://mdcomputers.in/product/gigabyte-mid-tower-cabinet-gb-c102g,3750
+2026-12-27,Case,Full Tower E-ATX,Dawg,Dawg X 490 E-ATX Full Tower Case,https://mdcomputers.in/product/dawg-x-490-full-tower-cabinet,4280
+2026-12-27,Case,Mid Tower ATX,Antec,Antec P6 Neo ARGB ATX Mid Tower Case,https://mdcomputers.in/product/antec-p6-neo-argb-mid-tower-cabinet,4400
+2026-12-27,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 302 ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/coolermaster-elite-302-argb-mini-tower-cabinet,4800
+2026-12-27,Case,Mid Tower ATX,Dawg,Dawg X 617 ARGB White ATX Mid Tower Case,https://mdcomputers.in/product/dawg-x-617-white-mid-tower-cabinet,5160
+2026-12-27,Case,Mini Tower M-ATX,Deepcool,DeepCool CH160 Plus White M-ATX Mini Tower Case,https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g,5625
+2026-12-27,Case,Mid Tower ATX,Dawg,Dawg Y 720 White ARGB ATX Mid Tower Case,https://mdcomputers.in/product/dawg-y-720-white-mid-tower-cabinet,5660
+2026-12-27,Case,Mid Tower ATX,Dawg,Dawg Y 738 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/dawg-y-738-mid-tower-cabinet,6140
+2026-12-27,Case,Mini Tower M-ATX,Dawg,Dawg Y 740 Cube ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/dawg-y-740-cube-cabinet,6200
+2026-12-27,Case,Mid Tower ATX,Dawg,Dawg Y 804 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/dawg-y-804-mid-tower-cabinet,7040
+2026-12-27,Case,Mid Tower ATX,Dawg,Dawg Y 804 White ARGB ATX Mid Tower Case,https://mdcomputers.in/product/dawg-y-804-white-mid-tower-cabinet,7280
+2026-12-27,Case,Mini Tower M-ATX,Deepcool,DeepCool CG380U 3F ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/deepcool-cg380u-3f-mini-tower-cabinet-r-cg380u-bkagm3-g,7399
+2026-12-27,Case,Mid Tower ATX,Deepcool,DeepCool CG580 4F V2 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/deepcool-cg580-4f-v2-mid-tower-cabinet-r-cg580-bkada4-g-2,7699
+2026-12-27,Case,Mid Tower ATX,Deepcool,DeepCool CG580 MESH 2F ARGB ATX Mid Tower Case,https://mdcomputers.in/product/deepcool-cg580-mesh-2f-mid-tower-cabinet-r-cg580mesh-bkapa2-g,7980
+2026-12-27,Case,Mid Tower ATX,Antec,Antec C5 Curve ARGB White ATX Mid Tower Case,https://mdcomputers.in/product/antec-c5-curve-argb-white-mid-tower-cabinet,8180
+2026-12-27,Case,Full Tower E-ATX,Antec,Antec C8 White E-ATX Full Tower Case,https://mdcomputers.in/product/antec-c8-white-full-tower-cabinet,8200
+2026-12-27,Case,Mid Tower ATX,Dawg,Dawg Y 820 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/dawg-y-820-mid-tower-cabinet,8240
+2026-12-27,Case,Mid Tower ATX,Cooler,Cooler Master MasterFrame 360 Stage LCD ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-360-stage-lcd-mid-tower-cabinet,23900
