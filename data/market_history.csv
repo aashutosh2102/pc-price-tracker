@@ -7174,3 +7174,52 @@ date,category,key,brand,name,url,price
 2026-12-28,Case,Mid Tower E-ATX,Cooler,Cooler Master MasterFrame 500 Mesh ARGB E-ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-500-mid-tower-cabinet-mf500m-khnn-s01,13550
 2026-12-28,Case,Full Tower E-ATX,Cooler,Cooler Master HAF II 500 E-ATX Full Tower Workstation Case,https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00,17620
 2026-12-28,Case,Mid Tower ATX,Cooler,Cooler Master MasterFrame 360 Stage LCD ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-360-stage-lcd-mid-tower-cabinet,23840
+2026-12-29,GPU,RTX 3050 8GB,Colorful,Colorful RTX 3050 Battle AX NB DUO V2-V 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/colorful-graphics-card-rtx-3050-battle-ax-nb-duo-8gb-v2-v,36608
+2026-12-29,GPU,RTX 3060 12GB,Galax,Galax GeForce RTX 3060 1-Click OC 12GB GDDR6 Graphics Card,https://mdcomputers.in/product/galax-1-click-oc-graphics-card-rtx-3060-12gb-36nol7md1voc,53560
+2026-12-29,GPU,RTX 5060,Asus,ASUS Dual RTX 5060 OC 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rtx5060-o8g,57069
+2026-12-29,GPU,RTX 5060,Zotac,ZOTAC RTX 5060 AMP 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5060-amp-graphics-card-zt-b50600f-10m,58273
+2026-12-29,GPU,RTX 5060,Msi,MSI RTX 5060 Gaming OC V1 8GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-gaming-oc-v1-graphics-card-g5060-8gcv1,59476
+2026-12-29,GPU,RX 9070 GRE,Asrock,ASRock RX 9070 GRE Steel Legend Dark OC 12GB GDDR6 Graphics Card,https://mdcomputers.in/product/asrock-steel-legend-dark-graphics-card-rx9070gre-sld-12go,71199
+2026-12-29,GPU,RX 9070 XT,Sapphire,Sapphire Nitro Plus RX 9070 XT OC 16GB GDDR6 Graphics Card,https://mdcomputers.in/product/sapphire-nitro-graphics-card-rx-9070-xt-11348-01-20g,115600
+2026-12-29,GPU,RTX 5070 Ti,Galax,Galax RTX 5070 Ti Ex Gamer 1-Click OC 3X 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/galax-ex-1-click-oc-graphics-card-rtx-5070-ti-57izn6mdbuex,160681
+2026-12-29,GPU,RTX 5070 Ti,Gigabyte,Gigabyte Aorus RTX 5070 Ti Master 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/gigabyte-aorus-graphics-card-gv-n507taorus-m-16gd,199999
+2026-12-29,GPU,RTX 5080,Asus,ASUS Prime RTX 5080 EVO OC 16GB GDDR7 Graphics Card,https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo,249999
+2026-12-29,Motherboard,H610 mATX,Asrock,ASRock H610M-X D5 M-ATX Motherboard,https://mdcomputers.in/product/asrock-h610m-x-d5-motherboard,5999
+2026-12-29,Motherboard,H310 mATX,Msi,MSI H310M Pro-M2 M-ATX Motherboard,https://mdcomputers.in/product/msi-h310m-pro-m2-motherboard,7600
+2026-12-29,Motherboard,B760 mATX,Gigabyte,Gigabyte B760M Aorus Elite WIFI6E DDR4 Gen5 M-ATX Motherboard,https://mdcomputers.in/product/gigabyte-b760m-aorus-elite-wifi6e-dd4-gen5-motherboard,18650
+2026-12-29,Motherboard,B860 ATX,Gigabyte,GIGABYTE B860 Eagle WIFI6E ATX Motherboard,https://mdcomputers.in/product/gigabyte-b860-eagle-wifi6e-motherboard,19000
+2026-12-29,RAM,DDR5 32GB kit 6000,Kingston,Kingston Fury Beast RGB White EXPO 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/kingston-ram-fury-beast-32gb-ddr5-kf560c30bweak2-32,66799
+2026-12-29,RAM,DDR5 8GB 4800,Apacer,Apacer 8GB 4800MHz DDR5 CL40 RAM,https://mdcomputers.in/product/apacer-ram-8gb-ddr5-fl-08g2a-rth,12399
+2026-12-29,RAM,DDR5 8GB 5600,Apacer,Apacer 8GB 5600MHz DDR5 CL46 RAM,https://mdcomputers.in/product/apacer-ram-8gb-ddr5-fl-08g2c-rkh,13899
+2026-12-29,RAM,DDR5 16GB 4800,Evm,EVM 16GB 4800MHz DDR5 RAM,https://mdcomputers.in/product/evm-ram-16gb-ddr5-evmt16g4800u88p,20260
+2026-12-29,RAM,DDR5 16GB 5600,Adata,Adata 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ran-16gb-ddr5-5600mhz-ad5u560016g-s,21399
+2026-12-29,RAM,DDR5 16GB 4800,Apacer,Apacer 16GB 4800MHz DDR5 CL40 RAM,https://mdcomputers.in/product/apacer-ram-16gb-ddr5-fl-16g2a-pth,21760
+2026-12-29,RAM,DDR5 16GB 5200,G.Skill,G.Skill Ripjaws S5 16GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/g-skill-ram-ripjaws-s5-16gb-ddr5-f5-5200j4040a16gx1-rs5k,23240
+2026-12-29,RAM,DDR5 16GB 5600,Apacer,Apacer 16GB 5600MHz DDR5 CL46 RAM,https://mdcomputers.in/product/apacer-ram-16gb-ddr5-fl-16g2c-pkh,24280
+2026-12-29,RAM,DDR5 32GB 4800,Apacer,Apacer 32GB 4800MHz DDR5 CL40 RAM,https://mdcomputers.in/product/apacer-ram-32gb-ddr5-fl-32g2a-pth,46480
+2026-12-29,RAM,DDR5 32GB 5200,Corsair,Corsair Vengeance 32GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-cmk32gx5m1b5200c40,46799
+2026-12-29,RAM,DDR5 32GB 5600,Apacer,Apacer 32GB 5600MHz DDR5 CL46 RAM,https://mdcomputers.in/product/apacer-ram-32gb-ddr5-fl-32g2c-pkh,48940
+2026-12-29,RAM,DDR5 64GB kit 6000,Adata,Adata XPG Lancer Blade RGB 64GB (32GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-64gb-ddr5-ax5u6000c3032g-dtlabrbk,119599
+2026-12-29,RAM,DDR5 64GB kit 6000,Teamgroup,TeamGroup T-Force Delta RGB DDR5 64GB (32GB x 2) 6000MHz CL30 RAM,https://mdcomputers.in/product/teamgroup-t-force-delta-rgb-ram-64gb-ff3d564g6000hc30cdc01,133540
+2026-12-29,RAM,DDR5 96GB kit 6400,Teamgroup,TeamGroup T-Create Expert DDR5 96GB (48GB x 2) 6400MHz CL32 RAM,https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01,173499
+2026-12-29,RAM,DDR5 128GB kit 6400,Corsair,Corsair Vengeance RGB 128GB (64GBx2) 6400MHz CL42 DDR5 RAM,https://mdcomputers.in/product/corsair-ram-vengeance-128gb-ddr5-cmh128gx5m2b6400c42,252999
+2026-12-29,SSD,1000GB Gen4,Crucial,Crucial P310 NVMe 1TB Gen4 SSD with Heatsink,https://mdcomputers.in/product/crucial-p310-1tb-nvme-ssd-ct1000p310ssd5,15799
+2026-12-29,SSD,500GB Gen4,Kingston,Kingston NV3 500GB NVMe Gen4 SSD,https://mdcomputers.in/product/kingston-nv3-500gb-ssd-snv3s-500g,9980
+2026-12-29,SSD,1000GB Gen4,Kingston,Kingston NV3 1TB NVMe Gen4 SSD,https://mdcomputers.in/product/kingston-nv3-1tb-ssd-snv3s-1000g,14999
+2026-12-29,SSD,1024GB Gen4,Kingston,Kingston KC3000 1024GB NVMe Gen4 SSD,https://mdcomputers.in/product/kingston-kc3000-1tb-nvme-ssd-skc3000s-1024g,21740
+2026-12-29,SSD,4000GB Gen4,Wd,WD Black SN7100 NVMe 4TB Gen4 SSD,https://mdcomputers.in/product/wd-black-sn7100-4tb-nvme-ssd-wds400t4x0e,66100
+2026-12-29,CPU Cooler,Air,Ant,Ant Esports V6 Digital ARGB 120mm CPU Air Cooler with Temperature Display,https://mdcomputers.in/product/ant-esports-v6-digital-argb-cpu-air-cooler,2700
+2026-12-29,CPU Cooler,Liquid,Nzxt,NZXT Kraken Core 240mm RGB CPU Liquid Cooler,https://mdcomputers.in/product/nzxt-kraken-core-240mm-rgb-liquid-cooler-rl-kr24c-b1,5300
+2026-12-29,CPU Cooler,Liquid 360mm,Ant,Ant Esports ICEStorm-360 ARGB CPU Liquid Cooler with Temperature Display,https://mdcomputers.in/product/ant-esports-icestorm-360mm-argb-liquid-cooler,5350
+2026-12-29,Power Supply,850W Gold,Corsair,Corsair RM850e ATX 3.1 Gold Fully Modular SMPS,https://mdcomputers.in/product/corsair-rm850e-cybenetics-gold-modular-smps-cp-9020296-in,11400
+2026-12-29,Power Supply,500W Unrated,Ant,Ant Value ECO500 SMPS,https://mdcomputers.in/product/ant-value-eco500-smps,860
+2026-12-29,Power Supply,750W Bronze,Thermaltake,Thermaltake Smart BX1 750W 80 Plus Bronze SMPS,https://mdcomputers.in/product/thermaltake-smart-bx1-bronze-smps-ps-spd-0750nnsabe-1,5720
+2026-12-29,Power Supply,1050W Gold,Thermaltake,Thermaltake Toughpower GF A3 1050 Watt Gold ATX 3.1 Fully Modular SMPS,https://mdcomputers.in/product/thermaltake-toughpower-gf-a3-1050w-gold-atx-3-1-modular-smps,13100
+2026-12-29,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 301 ARGB White M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-elite-mini-tower-cabinet-e301-wgnn-s00,4600
+2026-12-29,Case,Mid Tower ATX,Coco,Coco Sports STARK Z11 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/coconut-stark-z11-argb-mid-tower-cabinet,4700
+2026-12-29,Case,Mini Tower M-ATX,Cooler,Cooler Master Elite 481 Wood ARGB M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-elite-481-wood-mini-tower-cabinet-e481-khnn-s00,5200
+2026-12-29,Case,Mid Tower E-ATX,Thermaltake,Thermaltake View 270 Plus TG ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-270-plus-tg-white-mid-tower-cabinet,5600
+2026-12-29,Case,Mid Tower ATX,Ant,Ant Esports Crystal ARC ARGB White ATX Mid Tower Case,https://mdcomputers.in/product/ant-esports-crystal-arc-white-mid-tower-cabinet,8150
+2026-12-29,Case,Mid Tower ATX,Thermaltake,Thermaltake View 390 Air ARGB Snow White ATX Mid Tower Case,https://mdcomputers.in/product/thermaltake-view-390-air-mid-tower-cabinet-ca-11f-00m6wn-00,11220
+2026-12-29,Case,Mid Tower ATX,Deepcool,DeepCool CL6600 ARGB ATX Mid Tower Case,https://mdcomputers.in/product/deepcool-cl6600-mid-tower-cabinet,19600
+2026-12-29,Case,Mid Tower E-ATX,Fractal,Fractal Design Torrent TG Light Tint E-ATX Mid Tower Case,https://mdcomputers.in/product/fractal-design-torrent-mid-tower-cabinet-fd-c-tor1a-01,26600
