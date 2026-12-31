@@ -7278,3 +7278,48 @@ date,category,key,brand,name,url,price
 2026-12-30,Case,Mid Tower E-ATX,Lian,Lian Li Lancool 216 ARGB White E-ATX Mid Tower Case,https://mdcomputers.in/product/lian-li-lancool-216-argb-mid-tower-cabinet-g99-lan216rw-in,9999
 2026-12-30,Case,Full Tower E-ATX,Dawg,Dawg Y 907 ARGB E-ATX Full Tower Case,https://mdcomputers.in/product/dawg-y-907-full-tower-cabinet,13900
 2026-12-30,Case,Mid Tower E-ATX,Lian,Lian Li O11 Dynamic EVO RGB E-ATX White Mid Tower Case,https://mdcomputers.in/product/lian-li-o11-dynamic-evo-rgb-mid-tower-cabinet-g99-o11dergbw-in,18599
+2026-12-31,CPU,Ryzen 5 3400G,Amd,AMD Ryzen 5 3400G Processor with Radeon RX Vega 11 Graphics,https://mdcomputers.in/product/amd-ryzen-5-3400g-yd3400c5fhbox-desktop-processor,8700
+2026-12-31,CPU,Core i5-10400,Intel,Intel Core i5-10400 Processor,https://mdcomputers.in/product/intel-i5-10400-bx8070110400-desktop-processor,14850
+2026-12-31,CPU,Ryzen 5 9600X,Amd,AMD Ryzen 5 9600X Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-5-9600x-100-100001405wof-desktop-processor,18700
+2026-12-31,CPU,Ryzen 5 5600GT,Amd,AMD Ryzen 5 5600GT Processor with Radeon Graphics,https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor,21299
+2026-12-31,GPU,RX 7600,Asus,ASUS Dual RX 7600 EVO OC 8GB GDDR6 Graphics Card,https://mdcomputers.in/product/asus-dual-graphics-card-rx7600-o8g-evo,41599
+2026-12-31,GPU,RTX 5090,Inno3D,Inno3d RTX 5090 X3 OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/inno3d-rtx5090-x3-oc-graphics-card-n50903-32d7x-37593928,782840
+2026-12-31,GPU,RTX 5090,Msi,MSI RTX 5090 Ventus 3X OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-ventus-3x-oc-graphics-card-g5090-32v3c,818948
+2026-12-31,GPU,RTX 5090,Zotac,Zotac Gaming RTX 5090 Solid OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/zotac-rtx-5090-solid-oc-graphics-card-zt-b50900j-10p,830984
+2026-12-31,GPU,RTX 5090,Msi,MSI RTX 5090 Gaming Trio OC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5090-gaming-trio-oc-graphics-card-g5090-32gtc,843020
+2026-12-31,GPU,RTX 5090,Msi,MSI RTX 5090 Suprim SOC 32GB GDDR7 Graphics Card,https://mdcomputers.in/product/msi-rtx-5090-suprim-soc-graphics-card-g5090-32sps,855056
+2026-12-31,GPU,RTX 5090,Asus,Asus ROG Astral RTX 5090 OC Edition 20 32GB GDDR7 Graphics Card With Curved AMOLED Display,https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-p32g-edition-20,903200
+2026-12-31,Motherboard,B760 mATX,Msi,MSI Pro B760M-E DDR4 Motherboard,https://mdcomputers.in/product/msi-pro-b760m-e-ddr4-motherboard,8400
+2026-12-31,Motherboard,Z790 ATX,Msi,MSI Pro Z790-A WiFi 6E II ATX Motherboard,https://mdcomputers.in/product/msi-pro-z790-a-wifi-ii-motherboard,27650
+2026-12-31,Motherboard,ATX,Asus,Asus Pro WS TRX50-SAGE WIFI CEB Motherboard,https://mdcomputers.in/product/asus-pro-ws-trx50-sage-wifi-workstation-motherboard,94700
+2026-12-31,RAM,DDR4 16GB kit 3200,Klevv,Klevv Bolt X 16GB (8GBx2) 3200MHz CL16 DDR4 RAM,https://mdcomputers.in/product/klevv-ram-bolt-x-16gb-ddr4-kd48gu880-32a160u,11899
+2026-12-31,RAM,DDR4 16GB 3200,Verbatim,Verbatim 16GB 3200MHz CL22 DDR4 RAM,https://mdcomputers.in/product/verbatim-ram-16gb-3200mhz-ddr4-30126,11140
+2026-12-31,RAM,DDR5 16GB 5600,Adata,Adata 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ran-16gb-ddr5-5600mhz-ad5u560016g-s,22460
+2026-12-31,RAM,DDR5 16GB 5200,Corsair,Corsair Vengeance 16GB 5200MHz CL40 DDR5 RAM,https://mdcomputers.in/product/corsair-vengeance-16gb-ddr5-5200mhz-cmk16gx5m1b5200c40,22899
+2026-12-31,RAM,DDR5 16GB 5600,Lexar,Lexar 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/lexar-ram-16gb-ld5u16g56c46st-bgs,23380
+2026-12-31,RAM,DDR5 16GB 5600,Adata,Adata XPG Lancer Blade 16GB 5600MHz CL46 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-16gb-ddr5-ax5u5600c4616g-slabbk,23899
+2026-12-31,RAM,DDR5 16GB 6400,Crucial,Crucial Pro OC 16GB 6400MHz CL38 DDR5 RAM,https://mdcomputers.in/product/crucial-ram-pro-oc-16gb-ddr5-cp16g64c38u5b,25999
+2026-12-31,RAM,DDR5 32GB 6000,Adata,Adata XPG Lancer Blade 32GB 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3032g-slabbk,63140
+2026-12-31,RAM,DDR5 32GB kit 6000,Adata,Adata XPG Lancer Blade RGB White 32GB (16GBx2) 6000MHz CL30 DDR5 RAM,https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6000c3016g-dtlabrwh,63799
+2026-12-31,SSD,1000GB Gen5,Crucial,Crucial T710 1TB NVMe Gen5 SSD with Heatsink,https://mdcomputers.in/product/crucial-t710-1tb-nvme-ssd-ct1000t710ssd5,28240
+2026-12-31,SSD,120GB SATA,Lexar,Lexar NF100 SATA III 120GB SSD,https://mdcomputers.in/product/lexar-nf100-120gb-sata-iii-ssd-lnf100x120g-rnnng,2560
+2026-12-31,SSD,512GB SATA,Patriot,"Patriot P210 Internal SSD, 512GB",https://mdcomputers.in/product/patriot-p210-512gb-ssd-p210s512g25,5740
+2026-12-31,SSD,500GB SATA,Lexar,Lexar NF100 SATA III 500GB SSD,https://mdcomputers.in/product/lexar-nf100-500gb-sata-iii-ssd-lnf100x500g-rnnng,6670
+2026-12-31,SSD,1000GB SATA,Lexar,Lexar NF100 SATA III 1TB SSD,https://mdcomputers.in/product/lexar-nf100-1tb-sata-iii-ssd-lnf100x001t-rnnng,14080
+2026-12-31,SSD,1000GB Gen3,Wd,WD Green SN350 NVMe 1TB Gen3 SSD,https://mdcomputers.in/product/wd-green-sn350-1tb-nvme-ssd-wds100t3g0c,14840
+2026-12-31,Power Supply,750W Unrated,Ant,Ant Esports FG750 V2 750 Watt Fully Modular SMPS,https://mdcomputers.in/product/ant-esports-fg750-v2-gold-modular-smps,5700
+2026-12-31,Case,Mid Tower ATX,Aerocool,AeroCool Quantum Mesh RGB ATX Mid Tower Case,https://mdcomputers.in/product/aerocool-mid-tower-cabinet-quantum-mesh-g-bk-v3,4200
+2026-12-31,Case,Mini Tower M-ATX,Cooler,Cooler Master Qube 340 M-ATX Mini Tower Case,https://mdcomputers.in/product/cooler-master-qube-340-mini-tower-cabinet-q340-kgnn-s00,4800
+2026-12-31,Case,Mini Tower M-ATX,Cooler,Cooler Master Qube 340 M-ATX White Mini Tower Case,https://mdcomputers.in/product/cooler-master-qube-340-wh-mini-tower-cabinet-q340-wgnn-s00,4900
+2026-12-31,Case,Mid Tower ATX,Cooler,Cooler Master Elite 681 White ARGB ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-elite-681-mid-tower-cabinet-e681-whnn-s00,6200
+2026-12-31,Case,Mid Tower E-ATX,Cooler,Cooler Master Qube 540 Stardust Iron E-ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-qube-540-stardust-iron-mid-tower-cabinet,6400
+2026-12-31,Case,Mini Tower MATX,Lian,Lian Li A3-mATX White Mini Tower Case,https://mdcomputers.in/product/lian-li-a3-mini-tower-cabinet-g99-a3w-in,7300
+2026-12-31,Case,Mini Tower M-ATX,Lian,Lian Li B4 Wood M-ATX Mini Tower Case,https://mdcomputers.in/product/lian-li-b4-wood-mini-tower-cabinet-g99-b4x-wd-in,8750
+2026-12-31,Case,Mid Tower ATX,Lian,Lian Li O11 Dynamic Mini V2 Flow White ATX Mid Tower Case,https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet,10100
+2026-12-31,Case,Mid Tower E-ATX,Lian,Lian Li O11 Vision Compact E-ATX Mid Tower Case,https://mdcomputers.in/product/lian-li-o11-vision-compact-mid-tower-cabinet-g99-o11vpx-in,12500
+2026-12-31,Case,Full Tower E-ATX,Cooler,Cooler Master HAF II 500 E-ATX Full Tower Workstation Case,https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00,17500
+2026-12-31,Case,Mid Tower E-ATX,Lian,Lian Li O11 Dynamic EVO RGB E-ATX Mid Tower Case,https://mdcomputers.in/product/lian-li-o11-dynamic-evo-rgb-mid-tower-cabinet-g99-o11dergbx-in,18400
+2026-12-31,Case,Mid Tower E-ATX,Lian,Lian Li O11 Dynamic EVO RGB E-ATX White Mid Tower Case,https://mdcomputers.in/product/lian-li-o11-dynamic-evo-rgb-mid-tower-cabinet-g99-o11dergbw-in,18400
+2026-12-31,Case,Full Tower E-ATX,Lian,Lian Li O11 Dynamic EVO XL ARGB E-ATX Full Tower Case,https://mdcomputers.in/product/lian-li-o11-dynamic-evo-xl-full-tower-cabinet-g99-o11dexl-x-in,23800
+2026-12-31,Case,Mid Tower ATX,Cooler,Cooler Master MasterFrame 360 Stage LCD ATX Mid Tower Case,https://mdcomputers.in/product/cooler-master-masterframe-360-stage-lcd-mid-tower-cabinet,23900
+2026-12-31,Case,Full Tower E-ATX,Cooler,Cooler Master HAF 700 EVO ARGB Titanium Grey E-ATX Full Tower Case,https://mdcomputers.in/product/cooler-master-haf-evo-full-tower-cabinet-h700e-ignn-s00,46999
